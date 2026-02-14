@@ -1,0 +1,1906 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spells>
+	<instant group="attack" spellid="0" name="Spell de Teste" words="jutsu test" level="1" mana="30" premium="0" needweapon="0" exhaustion="500" groupcooldown="1000" needlearn="0" script="Jutsu Test.lua">
+		<vocation id="999"/>
+	</instant>
+	<!-- Jutsus Basicos -->
+	<instant group="support" spellid="1" name="Ress" words="Ress" lvl="1" ninjutsu="0" taijutsu="0" mana="0" soul="0" prem="0" needtarget="0" aggressive="0" exhaustion="500" needlearn="0" script="Ress.lua">
+	</instant>
+	<instant group="healing" spellid="2" name="Chakra Down" words="Chakra Down" lvl="1" ninjutsu="0" taijutsu="0" mana="0" soul="0" prem="0" selftarget="1" aggressive="0" exhaustion="500" needlearn="0" script="Chakra Down.lua">
+	</instant>
+	<!-- <instant group="support" spellid="3" name="Invis" words="Invis" lvl="1" taijutsu="0" ninjutsu="0" mana="0" prem="0" aggressive="0" exhaustion="500" needlearn="0" blockwalls="1" script="invisible.lua">
+	</instant> -->
+ 	<instant group="healing" spellid="3" name="Charge" words="Charge" lvl="1" ninjutsu="0" taijutsu="0" mana="0" soul="0" prem="0" selftarget="1" aggressive="0" exhaustion="500" needlearn="0" script="Charge.lua">
+	</instant>
+	<instant group="support" spellid="4" name="Light" words="Light" lvl="1" ninjutsu="1" taijutsu="0" mana="2" soul="0" prem="0" selftarget="1" aggressive="0" exhaustion="500" needlearn="0" script="Light.lua">
+	</instant>
+	<instant group="healing" spellid="5" name="Regeneration" words="Regeneration" lvl="1" ninjutsu="1" taijutsu="0" mana="15" soul="0" prem="0" selftarget="1" aggressive="0" exhaustion="500" needlearn="0" script="Regeneration.lua">
+	</instant>
+	<instant group="support" spellid="6" name="Bunshin no Jutsu" words="Bunshin no Jutsu" lvl="1" ninjutsu="1" taijutsu="0" mana="30" soul="0" prem="0" selftarget="1" aggressive="0" exhaustion="500" needlearn="0" script="Bunshin no Jutsu.lua">
+		<vocation id="1-7"/>
+		<vocation id="9-35"/>
+		<vocation id="50-147"/>
+		<vocation id="170-615"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="7" name="Henge no Jutsu" words="Henge no Jutsu" lvl="5" ninjutsu="5" taijutsu="0" mana="12" soul="0" prem="0" needtarget="1" range="999999" params="1" aggressive="0" exhaustion="500" needlearn="0" script="henge.lua">
+	</instant>
+	<instant group="support" spellid="8" name="Chakra Feet" words="Chakra Feet" lvl="10" ninjutsu="10" taijutsu="0" mana="20" soul="0" prem="0" selftarget="1" aggressive="0" exhaustion="500" needlearn="0" script="Chakra Feet.lua">
+	</instant>
+
+	<!-- Outros -->
+	<instant group="support" spellid="9" name="Kuchiyose no Jutsu" words="Kuchiyose no Jutsu" lvl="0" taijutsu="0" ninjutsu="0" mana="0" prem="0" aggressive="0" exhaustion="500" needlearn="0" blockwalls="1" script="Kuchiyose no Jutsu.lua">
+	</instant>
+	<instant group="support" spellid="10" name="Kai Kuchiyose" words="Kai Kuchiyose" lvl="0" taijutsu="0" ninjutsu="0" mana="0" prem="0" aggressive="0" exhaustion="500" needlearn="0" blockwalls="1" script="kai.lua">
+	</instant>
+	<instant group="healing" spellid="11" name="healmaster" words="healmaster" lvl="1000" taijutsu="0" mana="0" prem="0" aggressive="0" exhaustion="500" needlearn="1" script="healmaster.lua">
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="12" name="God Kill" words="God Kill" lvl="1" taijutsu="0" mana="0" prem="0" needtarget="1" range="8" aggressive="1" exhaustion="500" needlearn="0" script="God Kill.lua">
+		<vocation id="999"/>
+	</instant>
+
+	<!-- Naruto Jutsus -->
+	<instant group="attack" spellid="13" name="Uzumaki Naruto Rendan" words="Uzumaki Naruto Rendan" lvl="10" ninjutsu="5" taijutsu="0" mana="50" prem="0" needtarget="1" range="6" aggressive="1" exhaustion="500" needlearn="0" script="naruto/Uzumaki Naruto Rendan.lua">
+		<vocation id="1"/>
+		<vocation id="50-52"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="14" name="Kage Shuriken no Jutsu" words="Kage Shuriken no Jutsu" lvl="20" ninjutsu="15" taijutsu="0" mana="100" prem="0" needtarget="1" range="6" aggressive="1" exhaustion="500" needlearn="0" script="naruto/Kage Shuriken no Jutsu.lua">
+		<vocation id="1"/>
+		<vocation id="50-55"/>
+		<vocation id="57"/>
+		<vocation id="59-63"/>
+		<vocation id="548-549"/>
+		<vocation id="6"/>
+		<vocation id="120-133"/>
+		<vocation id="558-559"/>
+		<vocation id="25"/>
+		<vocation id="394-407"/>
+		<vocation id="594-595"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="15" name="Rasengan" words="Rasengan" lvl="50" ninjutsu="30" taijutsu="0" mana="200" prem="0" needtarget="1" range="1" aggressive="1" exhaustion="500" needlearn="0" script="naruto/Rasengan.lua">
+		<vocation id="1"/>
+		<vocation id="50-55"/>
+		<vocation id="57"/>
+		<vocation id="59-63"/>
+		<vocation id="548-549"/>
+		<vocation id="6"/>
+		<vocation id="120-133"/>
+		<vocation id="558-559"/>
+		<vocation id="22"/>
+		<vocation id="352-365"/>
+		<vocation id="588-589"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="16" name="Yoko Rasengan" words="Yoko Rasengan" lvl="75" ninjutsu="40" taijutsu="0" mana="300" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="naruto/Yoko Rasengan.lua">
+		<vocation id="1"/>
+		<vocation id="50-55"/>
+		<vocation id="57"/>
+		<vocation id="59-63"/>
+		<vocation id="548-549"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="17" name="Oodama Rasengan" words="Oodama Rasengan" lvl="100" ninjutsu="50" taijutsu="0" mana="400" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="naruto/Oodama Rasengan.lua">
+		<vocation id="53-55"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="18" name="Fuuton Rasenshuriken" words="Fuuton Rasenshuriken" lvl="125" ninjutsu="60" taijutsu="0" mana="500" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="naruto/Fuuton Rasenshuriken.lua">
+		<vocation id="53-55"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="19" name="Yoko Chakra Control" words="Yoko Chakra Control" lvl="150" ninjutsu="70" taijutsu="0" mana="600" prem="0" needtarget="1" range="5" aggressive="1" exhaustion="500" needlearn="0" script="naruto/Yoko Chakra Control.lua">
+		<vocation id="53-56"/>
+		<vocation id="58"/>
+		<vocation id="113-119"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="20" name="Yoko Imari" words="Yoko Imari" lvl="175" ninjutsu="70" taijutsu="0" mana="700" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="naruto/Yoko Imari.lua">
+		<vocation id="56"/>
+		<vocation id="58"/>
+		<vocation id="113-119"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="21" name="Senpo Odama Rasengan" words="Senpo Odama Rasengan" lvl="100" ninjutsu="50" taijutsu="0" mana="400" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="naruto/Senpo Odama Rasengan.lua">
+		<vocation id="57"/>
+		<vocation id="59"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="22" name="Senpo Cho Odama Rasengan" words="Senpo Cho Odama Rasengan" lvl="125" ninjutsu="60" taijutsu="0" mana="500" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="naruto/Senpo Cho Odama Rasengan.lua">
+		<vocation id="57"/>
+		<vocation id="59"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="23" name="Odama Rasen Tairengan" words="Odama Rasen Tairengan" lvl="150" ninjutsu="70" taijutsu="0" mana="600" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="naruto/Odama Rasen Tairengan.lua">
+		<vocation id="57"/>
+		<vocation id="59"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="24" name="Senpo Rasenshuriken" words="Senpo Rasenshuriken" lvl="200" ninjutsu="80" taijutsu="0" mana="700" prem="0" needtarget="1" range="5" aggressive="1" exhaustion="500" needlearn="0" script="naruto/Senpo Rasenshuriken.lua">
+		<vocation id="57"/>
+		<vocation id="59"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="25" name="Senpo Cho Odama Rasen Tarengan" words="Senpo Cho Odama Rasen Tarengan" lvl="250" ninjutsu="90" taijutsu="0" mana="800" prem="0" needtarget="1" range="5" aggressive="1" exhaustion="500" needlearn="0" script="naruto/Senpo Cho Odama Rasen Tarengan.lua">
+		<vocation id="57"/>
+		<vocation id="59"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="26" name="Rasenrengan" words="Rasenrengan" lvl="100" ninjutsu="50" taijutsu="0" mana="400" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="naruto/Rasenrengan.lua">
+		<vocation id="60-63"/>
+		<vocation id="548-549"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="27" name="Rasenkyugan" words="Rasenkyugan" lvl="125" ninjutsu="60" taijutsu="0" mana="500" prem="0" needtarget="1" range="3" aggressive="1" exhaustion="500" needlearn="0" script="naruto/Rasenkyugan.lua">
+		<vocation id="60-63"/>
+		<vocation id="548-549"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="28" name="Mini Rasenshuriken" words="Mini Rasenshuriken" lvl="150" ninjutsu="70" taijutsu="0" mana="600" prem="0" needtarget="1" range="5" aggressive="1" exhaustion="500" needlearn="0" script="naruto/Mini Rasenshuriken.lua">
+		<vocation id="60-62"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="29" name="Wakusei Rasengan" words="Wakusei Rasengan" lvl="200" ninjutsu="80" taijutsu="0" mana="700" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="naruto/Wakusei Rasengan.lua">
+		<vocation id="60-62"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="30" name="Cho Mini Bijudama" words="Cho Mini Bijudama" lvl="250" ninjutsu="90" taijutsu="0" mana="800" prem="0" needtarget="1" range="1" aggressive="1" exhaustion="500" needlearn="0" script="naruto/Cho Mini Bijudama.lua">
+		<vocation id="60-62"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="31" name="Bijudama" words="Bijudama" lvl="300" ninjutsu="100" taijutsu="0" mana="1000" prem="0" needtarget="1" range="7" aggressive="1" exhaustion="500" needlearn="0" script="naruto/Bijudama.lua">
+		<vocation id="60-62"/>
+		<vocation id="123-133"/>
+		<vocation id="558-559"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="32" name="Fuuton Odama Rasenshuriken" words="Fuuton Odama Rasenshuriken" lvl="150" ninjutsu="70" taijutsu="0" mana="600" prem="0" needtarget="1" range="7" aggressive="1" exhaustion="500" needlearn="0" script="naruto/Fuuton Odama Rasenshuriken.lua">
+		<vocation id="63"/>
+		<vocation id="548-549"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="33" name="Senpo Yoton Rasenshuriken" words="Senpo Yoton Rasenshuriken" lvl="200" ninjutsu="80" taijutsu="0" mana="700" prem="0" needtarget="1" range="7" aggressive="1" exhaustion="500" needlearn="0" script="naruto/Senpo Yoton Rasenshuriken.lua">
+		<vocation id="63"/>
+		<vocation id="548-549"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="34" name="Senpo Jiton Rasengan" words="Senpo Jiton Rasengan" lvl="250" ninjutsu="90" taijutsu="0" mana="800" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="naruto/Senpo Jiton Rasengan.lua">
+		<vocation id="63"/>
+		<vocation id="548-549"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="35" name="Bijudama Rasenshuriken" words="Bijudama Rasenshuriken" lvl="300" ninjutsu="100" taijutsu="0" mana="1000" prem="0" needtarget="1" range="7" aggressive="1" exhaustion="500" needlearn="0" script="naruto/Bijudama Rasenshuriken.lua">
+		<vocation id="63"/>
+		<vocation id="548-549"/>
+		<vocation id="999"/>
+	</instant>
+    <!-- Especiais Naruto -->
+	<instant group="healing" spellid="36" name="Kyuubi Chikara" words="Kyuubi Chikara" lvl="50" ninjutsu="35" taijutsu="0" mana="250" soul="4" prem="0" selftarget="1" aggressive="0" exhaustion="500" needlearn="0" script="naruto/Kyuubi Chikara.lua">
+		<vocation id="1"/>
+		<vocation id="50-63"/>
+		<vocation id="548-549"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="37" name="Sannin Sense" words="Sannin Sense" lvl="100" ninjutsu="60" taijutsu="0" mana="500" soul="1" prem="0" params="1" playernameparam="1" aggressive="0" exhaustion="500" needlearn="0" script="naruto/Sannin Sense.lua">
+		<vocation id="57"/>
+		<vocation id="59-63"/>
+		<vocation id="548-549"/>
+		<vocation id="22"/>
+		<vocation id="352-365"/>
+		<vocation id="588-589"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="healing" spellid="38" name="Sannin Mode" words="Sannin Mode" lvl="200" ninjutsu="80" taijutsu="0" mana="1000" soul="12" prem="1" aggressive="0" selftarget="1" exhaustion="500" needlearn="0" script="naruto/Sannin Mode.lua">
+		<vocation id="57"/>
+		<vocation id="59-63"/>
+		<vocation id="548-549"/>
+		<vocation id="355-365"/>
+		<vocation id="588-589"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="healing" spellid="39" name="Kurama" words="Kurama" lvl="300" ninjutsu="100" taijutsu="0" mana="1000" soul="16" prem="1" aggressive="0" selftarget="1" exhaustion="500" needlearn="0" script="naruto/Kurama.lua">
+		<vocation id="53-63"/>
+		<vocation id="548-549"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="healing" spellid="40" name="Kurama Chikara" words="Kurama Chikara" lvl="300" ninjutsu="100" taijutsu="0" mana="1000" soul="16" prem="1" params="1" playernameparam="1" aggressive="0" exhaustion="500" needlearn="0" script="naruto/Kurama Chikara.lua">
+		<vocation id="53-63"/>
+		<vocation id="548-549"/>
+		<vocation id="999"/>
+	</instant>
+
+	<!-- Sasuke Jutsus -->
+	<instant group="attack" spellid="41" name="Katon Gokakyu no Jutsu" words="Katon Gokakyu no Jutsu" lvl="10" ninjutsu="5" taijutsu="0" mana="50" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="sasuke/Katon Gokakyu no Jutsu.lua">
+		<vocation id="2"/>
+		<vocation id="64-77"/>
+		<vocation id="550-551"/>
+		<vocation id="7"/>
+		<vocation id="134-147"/>
+		<vocation id="560-561"/>
+		<vocation id="27"/>
+		<vocation id="422-435"/>
+		<vocation id="598-599"/>
+		<vocation id="28"/>
+		<vocation id="436-449"/>
+		<vocation id="600-601"/>
+		<vocation id="33"/>
+		<vocation id="506-519"/>
+		<vocation id="610-611"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="42" name="Katon Hosenka no Jutsu" words="Katon Hosenka no Jutsu" lvl="20" ninjutsu="15" taijutsu="0" mana="100" prem="0" needtarget="1" range="7" aggressive="1" exhaustion="500" needlearn="0" script="sasuke/Katon Hosenka no Jutsu.lua">
+		<vocation id="2"/>
+		<vocation id="64-66"/>
+		<vocation id="27"/>
+		<vocation id="422-435"/>
+		<vocation id="598-599"/>
+		<vocation id="28"/>
+		<vocation id="436-449"/>
+		<vocation id="600-601"/>
+		<vocation id="33"/>
+		<vocation id="506-519"/>
+		<vocation id="610-611"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="43" name="Chidori" words="Chidori" lvl="50" ninjutsu="30" taijutsu="0" mana="200" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="sasuke/Chidori.lua">
+		<vocation id="2"/>
+		<vocation id="64-77"/>
+		<vocation id="550-551"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="44" name="Katon Ryuka no Jutsu" words="Katon Ryuka no Jutsu" lvl="75" ninjutsu="40" taijutsu="0" mana="300" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="sasuke/Katon Ryuka no Jutsu.lua">
+		<vocation id="2"/>
+		<vocation id="64-66"/>
+		<vocation id="550-551"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="45" name="Kuchiyose Raiko Kenka" words="Kuchiyose Raiko Kenka" lvl="20" ninjutsu="15" taijutsu="0" mana="100" prem="0" needtarget="1" range="7" aggressive="1" exhaustion="500" needlearn="0" script="sasuke/Kuchiyose Raiko Kenka.lua">
+		<vocation id="2"/>
+		<vocation id="64-66"/>
+		<vocation id="550-551"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="46" name="Chidori Senbon" words="Chidori Senbon" lvl="75" ninjutsu="40" taijutsu="0" mana="300" prem="0" needtarget="1" range="7" aggressive="1" exhaustion="500" needlearn="0" script="sasuke/Chidori Senbon.lua">
+		<vocation id="67-77"/>
+		<vocation id="550-551"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="47" name="Katon Goryuka no Jutsu" words="Katon Goryuka no Jutsu" lvl="100" ninjutsu="500" taijutsu="0" mana="400" prem="0" needtarget="1" range="7" aggressive="1" exhaustion="500" needlearn="0" script="sasuke/Katon Goryuka no Jutsu.lua">
+		<vocation id="67-77"/>
+		<vocation id="550-551"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="48" name="Chidori Nagashi" words="Chidori Nagashi" lvl="125" ninjutsu="60" taijutsu="0" mana="500" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="sasuke/Chidori Nagashi.lua">
+		<vocation id="67-77"/>
+		<vocation id="550-551"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="49" name="Kirin" words="Kirin" lvl="150" ninjutsu="70" taijutsu="0" mana="600" prem="0" needtarget="1" range="7" aggressive="1" exhaustion="500" needlearn="0" script="sasuke/Kirin.lua">
+		<vocation id="67-77"/>
+		<vocation id="550-551"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="50" name="Amaterasu" words="Amaterasu" lvl="200" ninjutsu="80" taijutsu="0" mana="700" prem="0" needtarget="1" range="7" aggressive="1" exhaustion="500" needlearn="0" script="sasuke/Amaterasu.lua">
+		<vocation id="67-77"/>
+		<vocation id="550-551"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="51" name="Enton Susanoo Kagutsuchi" words="Enton Susanoo Kagutsuchi" lvl="250" ninjutsu="90" taijutsu="0" mana="800" prem="0" needtarget="1" range="7" aggressive="1" exhaustion="500" needlearn="0" script="sasuke/Enton Susanoo Kagutsuchi.lua">
+		<vocation id="67-77"/>
+		<vocation id="550-551"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="52" name="Enton Yasaka no Magatama" words="Enton Yasaka no Magatama" lvl="300" ninjutsu="100" taijutsu="0" mana="1000" prem="0" needtarget="1" range="7" aggressive="1" exhaustion="500" needlearn="0" script="sasuke/Enton Yasaka no Magatama.lua">
+		<vocation id="67-77"/>
+		<vocation id="550-551"/>
+		<vocation id="999"/>
+	</instant>
+	<!-- Especiais Sasuke -->
+	<instant group="support" spellid="53" name="Sharingan" words="Sharingan" lvl="25" ninjutsu="20" taijutsu="0" mana="150" soul="2" prem="0" selftarget="1" aggressive="0" exhaustion="500" needlearn="0" script="sasuke/Sharingan.lua">
+		<vocation id="2"/>
+		<vocation id="64-77"/>
+		<vocation id="550-551"/>
+		<vocation id="7"/>
+		<vocation id="134-147"/>
+		<vocation id="560-561"/>
+		<vocation id="27"/>
+		<vocation id="422-435"/>
+		<vocation id="598-599"/>
+		<vocation id="28"/>
+		<vocation id="436-449"/>
+		<vocation id="600-601"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="54" name="Genjutsu Sharingan" words="Genjutsu Sharingan" lvl="50" ninjutsu="35" taijutsu="0" mana="250" soul="4" prem="0" needtarget="1" range="5" aggressive="1" exhaustion="500" needlearn="0" script="sasuke/Genjutsu Sharingan.lua">
+		<vocation id="2"/>
+		<vocation id="65-77"/>
+		<vocation id="550-551"/>
+		<vocation id="33"/>
+		<vocation id="506-519"/>
+		<vocation id="610-611"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="55" name="Setsuna" words="Setsuna" lvl="100" ninjutsu="60" taijutsu="0" mana="500" soul="10" prem="0" needtarget="1" range="7" aggressive="1" exhaustion="500" needlearn="0" script="sasuke/Setsuna.lua">
+		<vocation id="67-77"/>
+		<vocation id="550-551"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="56" name="Kagutsuchi" words="Kagutsuchi" lvl="200" ninjutsu="80" taijutsu="0" mana="1000" soul="10" prem="1" needtarget="1" range="5" aggressive="1" exhaustion="500" needlearn="0" script="sasuke/Kagutsuchi.lua">
+		<vocation id="67-77"/>
+		<vocation id="550-551"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="57" name="Susanoo" words="Susanoo" lvl="300" ninjutsu="100" taijutsu="0" mana="2000" soul="16" prem="1" selftarget="1" aggressive="0" exhaustion="500" needlearn="0" script="sasuke/Susanoo.lua">
+		<vocation id="67-77"/>
+		<vocation id="550-551"/>
+		<vocation id="999"/>
+	</instant>
+
+	<!-- Sakura Jutsus -->
+	<instant group="attack" spellid="58" name="Shuriken Kogeki" words="Shuriken Kogeki" lvl="10" ninjutsu="5" taijutsu="0" mana="50" prem="0" needtarget="1" range="5" aggressive="1" exhaustion="500" needlearn="0" script="sakura/Shuriken Kogeki.lua">
+		<vocation id="3"/>
+		<vocation id="78-91"/>
+		<vocation id="552-553"/>
+		<vocation id="12"/>
+		<vocation id="212-225"/>
+		<vocation id="568-569"/>
+		<vocation id="22"/>
+		<vocation id="352-365"/>
+		<vocation id="588-589"/>
+		<vocation id="25"/>
+		<vocation id="394-407"/>
+		<vocation id="594-595"/>
+		<vocation id="29"/>
+		<vocation id="450-463"/>
+		<vocation id="602-603"/>
+		<vocation id="30"/>
+		<vocation id="464-477"/>
+		<vocation id="604-605"/>
+		<vocation id="32"/>
+		<vocation id="492-505"/>
+		<vocation id="608-609"/>
+		<vocation id="34"/>
+		<vocation id="520-533"/>
+		<vocation id="612-613"/>
+		<vocation id="35"/>
+		<vocation id="534-547"/>
+		<vocation id="614-615"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="59" name="Fubuki no Jutsu" words="Fubuki no Jutsu" lvl="20" ninjutsu="15" taijutsu="0" mana="100" prem="0" needtarget="1" range="5" aggressive="1" exhaustion="500" needlearn="0" script="sakura/Fubuki no Jutsu.lua">
+		<vocation id="3"/>
+		<vocation id="78-91"/>
+		<vocation id="552-553"/>
+		<vocation id="4"/>
+		<vocation id="92-105"/>
+		<vocation id="554-555"/>
+		<vocation id="10"/>
+		<vocation id="184-197"/>
+		<vocation id="564-565"/>
+		<vocation id="15"/>
+		<vocation id="254-267"/>
+		<vocation id="574-575"/>
+		<vocation id="17"/>
+		<vocation id="282-295"/>
+		<vocation id="578-579"/>
+		<vocation id="20"/>
+		<vocation id="324-337"/>
+		<vocation id="584-585"/>
+		<vocation id="24"/>
+		<vocation id="380-393"/>
+		<vocation id="592-593"/>
+		<vocation id="29"/>
+		<vocation id="450-463"/>
+		<vocation id="602-603"/>
+		<vocation id="30"/>
+		<vocation id="464-477"/>
+		<vocation id="604-605"/>
+		<vocation id="34"/>
+		<vocation id="520-533"/>
+		<vocation id="612-613"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="60" name="Fubukyu no Jutsu" words="Fubukyu no Jutsu" lvl="50" ninjutsu="30" taijutsu="0" mana="200" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="sakura/Fubukyu no Jutsu.lua">
+		<vocation id="3"/>
+		<vocation id="78-91"/>
+		<vocation id="552-553"/>
+		<vocation id="17"/>
+		<vocation id="282-295"/>
+		<vocation id="578-579"/>
+		<vocation id="24"/>
+		<vocation id="380-393"/>
+		<vocation id="592-593"/>
+		<vocation id="34"/>
+		<vocation id="520-533"/>
+		<vocation id="612-613"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="61" name="Mystical Palm" words="Mystical Palm" lvl="75" ninjutsu="40" taijutsu="0" mana="300" prem="0" needtarget="1" range="1" aggressive="1" exhaustion="500" needlearn="0" script="sakura/Mystical Palm.lua">
+		<vocation id="3"/>
+		<vocation id="78-91"/>
+		<vocation id="552-553"/>
+		<vocation id="24"/>
+		<vocation id="380-393"/>
+		<vocation id="592-593"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="62" name="Chakra no Mesu" words="Chakra no Mesu" lvl="100" ninjutsu="50" taijutsu="0" mana="400" prem="0" needtarget="1" range="1" aggressive="1" exhaustion="500" needlearn="0" script="sakura/Chakra no Mesu.lua">
+		<vocation id="81-91"/>
+		<vocation id="552-553"/>
+		<vocation id="285-295"/>
+		<vocation id="578-579"/>
+		<vocation id="341-351"/>
+		<vocation id="586-587"/>
+		<vocation id="369-379"/>
+		<vocation id="590-591"/>
+		<vocation id="383-393"/>
+		<vocation id="592-593"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="63" name="Oukashou" words="Oukashou" lvl="125" ninjutsu="60" taijutsu="0" mana="500" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="sakura/Oukashou.lua">
+		<vocation id="81-91"/>
+		<vocation id="552-553"/>
+		<vocation id="383-393"/>
+		<vocation id="592-593"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="64" name="Chakra Enhanced" words="Chakra Enhanced" lvl="150" ninjutsu="70" taijutsu="0" mana="600" prem="0" needtarget="1" range="1" aggressive="1" exhaustion="500" needlearn="0" script="sakura/Chakra Enhanced.lua">
+		<vocation id="81-91"/>
+		<vocation id="552-553"/>
+		<vocation id="383-393"/>
+		<vocation id="592-593"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="65" name="Shannaro" words="Shannaro" lvl="200" ninjutsu="80" taijutsu="0" mana="700" prem="0" needtarget="1" range="1" aggressive="1" exhaustion="500" needlearn="0" script="sakura/Shannaro.lua">
+		<vocation id="81-91"/>
+		<vocation id="552-553"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="66" name="Kekkai Shiho Fujin" words="Kekkai Shiho Fujin" lvl="250" ninjutsu="90" taijutsu="0" mana="800" prem="0" needtarget="1" range="3" aggressive="1" exhaustion="500" needlearn="0" script="sakura/Kekkai Shiho Fujin.lua">
+		<vocation id="81-91"/>
+		<vocation id="552-553"/>
+		<vocation id="285-295"/>
+		<vocation id="578-579"/>
+		<vocation id="383-393"/>
+		<vocation id="592-593"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="67" name="Oukashou Shannaro" words="Oukashou Shannaro" lvl="300" ninjutsu="100" taijutsu="0" mana="1000" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="sakura/Oukashou Shannaro.lua">
+		<vocation id="81-91"/>
+		<vocation id="552-553"/>
+		<vocation id="999"/>
+	</instant>
+    <!-- Especiais Sakura -->
+	<instant group="healing" spellid="68" name="Mystical Heal" words="Mystical Heal" lvl="50" ninjutsu="35" taijutsu="0" mana="250" soul="0" prem="0" aggressive="0" selftarget="0" exhaustion="500" needlearn="0" script="sakura/Mystical Heal.lua">
+		<vocation id="3"/>
+		<vocation id="78-91"/>
+		<vocation id="552-553"/>
+		<vocation id="21"/>
+		<vocation id="338-351"/>
+		<vocation id="586-587"/>
+		<vocation id="24"/>
+		<vocation id="380-393"/>
+		<vocation id="592-593"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="healing" spellid="69" name="Mystical Palm Heal" words="Mystical Palm Heal" lvl="50" ninjutsu="35" taijutsu="0" mana="250" soul="0" prem="0" params="1" playernameparam="1" aggressive="0" exhaustion="500" needlearn="0" script="sakura/Mystical Palm Heal.lua">
+		<vocation id="3"/>
+		<vocation id="78-91"/>
+		<vocation id="552-553"/>
+		<vocation id="17"/>
+		<vocation id="282-295"/>
+		<vocation id="578-579"/>
+		<vocation id="21"/>
+		<vocation id="338-351"/>
+		<vocation id="586-587"/>
+		<vocation id="24"/>
+		<vocation id="380-393"/>
+		<vocation id="592-593"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="healing" spellid="70" name="Souzou Saisei no Jutsu" words="Souzou Saisei no Jutsu" lvl="100" ninjutsu="60" taijutsu="0" mana="500" soul="0" prem="0" aggressive="0" selftarget="1" exhaustion="500" needlearn="0" script="sakura/Souzou Saisei no Jutsu.lua">
+		<vocation id="81-91"/>
+		<vocation id="552-553"/>
+		<vocation id="383-393"/>
+		<vocation id="592-593"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="healing" spellid="71" name="Mystical Palm Buff" words="Mystical Palm Buff" lvl="200" ninjutsu="80" taijutsu="0" mana="1000" soul="2" prem="1" params="1" playernameparam="1" aggressive="0" exhaustion="500" needlearn="0" script="sakura/Mystical Palm Buff.lua">
+		<vocation id="81-91"/>
+		<vocation id="552-553"/>
+		<vocation id="24"/>
+		<vocation id="380-393"/>
+		<vocation id="592-593"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="healing" spellid="72" name="Byakugo no In Mega" words="Byakugo no In Mega" lvl="300" ninjutsu="100" taijutsu="0" mana="2000" soul="32" prem="1" aggressive="0" selftarget="1" exhaustion="500" needlearn="0" script="sakura/Byakugo no In Mega.lua">
+		<vocation id="81-91"/>
+		<vocation id="552-553"/>
+		<vocation id="383-393"/>
+		<vocation id="592-593"/>
+		<vocation id="999"/>
+	</instant>
+
+	<!-- Sai Jutsus -->
+	<instant group="attack" spellid="73" name="Throw Senbon" words="Throw Senbon" lvl="10" ninjutsu="5" taijutsu="0" mana="50" prem="0" needtarget="1" range="5" aggressive="1" exhaustion="500" needlearn="0" script="sai/Throw Senbon.lua">
+		<vocation id="4"/>
+		<vocation id="92-105"/>
+		<vocation id="554-555"/>
+		<vocation id="10"/>
+		<vocation id="184-197"/>
+		<vocation id="564-565"/>
+		<vocation id="17"/>
+		<vocation id="282-295"/>
+		<vocation id="578-579"/>
+		<vocation id="21"/>
+		<vocation id="338-351"/>
+		<vocation id="586-587"/>
+		<vocation id="23"/>
+		<vocation id="366-379"/>
+		<vocation id="590-591"/>
+		<vocation id="24"/>
+		<vocation id="380-393"/>
+		<vocation id="592-593"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="74" name="Choju Giga Mausu" words="Choju Giga Mausu" lvl="50" ninjutsu="30" taijutsu="0" mana="200" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="sai/Choju Giga Mausu.lua">
+		<vocation id="4"/>
+		<vocation id="92-105"/>
+		<vocation id="554-555"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="75" name="Choju Giga Hebi" words="Choju Giga Hebi" lvl="75" ninjutsu="40" taijutsu="0" mana="300" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="sai/Choju Giga Hebi.lua">
+		<vocation id="4"/>
+		<vocation id="92-105"/>
+		<vocation id="554-555"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="76" name="Choju Giga Raion" words="Choju Giga Raion" lvl="100" ninjutsu="50" taijutsu="0" mana="400" prem="0" needtarget="1" range="6" aggressive="1" exhaustion="500" needlearn="0" script="sai/Choju Giga Raion.lua">
+		<vocation id="95-105"/>
+		<vocation id="554-555"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="77" name="Choju Giga Tori" words="Choju Giga Tori" lvl="125" ninjutsu="60" taijutsu="0" mana="500" prem="0" needtarget="1" range="6" aggressive="1" exhaustion="500" needlearn="0" script="sai/Choju Giga Tori.lua">
+		<vocation id="95-105"/>
+		<vocation id="554-555"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="78" name="Sumi Nagashi" words="Sumi Nagashi" lvl="150" ninjutsu="70" taijutsu="0" mana="600" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="sai/Sumi Nagashi.lua">
+		<vocation id="95-105"/>
+		<vocation id="554-555"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="79" name="Choju Giga Ryuuka" words="Choju Giga Ryuuka" lvl="200" ninjutsu="80" taijutsu="0" mana="700" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="sai/Choju Giga Ryuuka.lua">
+		<vocation id="95-105"/>
+		<vocation id="554-555"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="80" name="Choju Giga Punchi" words="Choju Giga Punchi" lvl="250" ninjutsu="90" taijutsu="0" mana="800" prem="0" needtarget="1" range="6" aggressive="1" exhaustion="500" needlearn="0" script="sai/Choju Giga Punchi.lua">
+		<vocation id="95-105"/>
+		<vocation id="554-555"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="81" name="Fuinjutsu Koshi Tandan" words="Fuinjutsu Koshi Tandan" lvl="300" ninjutsu="100" taijutsu="0" mana="1000" prem="0" needtarget="1" range="6" aggressive="1" exhaustion="500" needlearn="0" script="sai/Fuinjutsu Koshi Tandan.lua">
+		<vocation id="95-105"/>
+		<vocation id="554-555"/>
+		<vocation id="999"/>
+	</instant>
+    <!-- Especiais Sai -->
+	<instant group="support" spellid="82" name="Sumi no Jutsu" words="Sumi no Jutsu" lvl="25" ninjutsu="20" taijutsu="0" mana="150" soul="2" prem="0" selftarget="1" aggressive="0" exhaustion="500" needlearn="0" script="sai/Sumi no Jutsu.lua">
+		<vocation id="4"/>
+		<vocation id="92-105"/>
+		<vocation id="554-555"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="83" name="Sumi Sense" words="Sumi Sense" lvl="50" ninjutsu="35" taijutsu="0" mana="250" soul="0" prem="0" params="1" playernameparam="1" aggressive="0" exhaustion="500" needlearn="0" script="sai/Sumi Sense.lua">
+		<vocation id="4"/>
+		<vocation id="92-105"/>
+		<vocation id="554-555"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="84" name="Nimpo Choju Giga" words="Nimpo Choju Giga" lvl="100" ninjutsu="60" taijutsu="0" mana="500" soul="8" prem="0" selftarget="1" aggressive="0" exhaustion="500" needlearn="0" script="sai/Nimpo Choju Giga.lua">
+		<vocation id="4"/>
+		<vocation id="92-105"/>
+		<vocation id="554-555"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="85" name="Sumigasumi no Jutsu" words="Sumigasumi no Jutsu" lvl="200" ninjutsu="80" taijutsu="0" mana="1000" soul="12" prem="1" selftarget="1" aggressive="0" exhaustion="500" needlearn="0" script="sai/Sumigasumi no Jutsu.lua">
+		<vocation id="95-105"/>
+		<vocation id="554-555"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="86" name="Koshi Tandan Fuin" words="Koshi Tandan Fuin" lvl="300" ninjutsu="100" taijutsu="0" mana="2000" soul="10" prem="1" needtarget="1" range="6" aggressive="1" exhaustion="500" needlearn="0" script="sai/Koshi Tandan Fuin.lua">
+		<vocation id="95-105"/>
+		<vocation id="554-555"/>
+		<vocation id="999"/>
+	</instant>
+
+	<!-- Bee Jutsus -->
+	<instant group="attack" spellid="87" name="Rariatto" words="Rariatto" lvl="10" ninjutsu="5" taijutsu="0" mana="50" soul="0" prem="0" needtarget="1" range="1" aggressive="1" exhaustion="500" needlearn="0" script="bee/Rariatto.lua">
+		<vocation id="5"/>
+		<vocation id="106-119"/>
+		<vocation id="556-557"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="88" name="Soltar Tinta" words="Soltar Tinta" lvl="20" ninjutsu="15" taijutsu="0" mana="100" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="bee/Soltar Tinta.lua">
+		<vocation id="5"/>
+		<vocation id="106-119"/>
+		<vocation id="556-557"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="89" name="Raiton Enpitsu Kogeki" words="Raiton Enpitsu Kogeki" lvl="50" ninjutsu="30" taijutsu="0" mana="200" soul="0" prem="0" needtarget="1" range="6" aggressive="1" exhaustion="500" needlearn="0" script="bee/Raiton Enpitsu Kogeki.lua">
+		<vocation id="5"/>
+		<vocation id="106-119"/>
+		<vocation id="556-557"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="90" name="Heddo Batto" words="Heddo Batto" lvl="75" ninjutsu="40" taijutsu="0" mana="300" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="bee/Heddo Batto.lua">
+		<vocation id="5"/>
+		<vocation id="106-119"/>
+		<vocation id="556-557"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="91" name="Fuinjutsu Okutopasu Horudo" words="Fuinjutsu Okutopasu Horudo" lvl="100" ninjutsu="50" taijutsu="0" mana="400" soul="0" prem="0" needtarget="1" range="3" aggressive="1" exhaustion="500" needlearn="0" script="bee/Fuinjutsu Okutopasu Horudo.lua">
+		<vocation id="109-119"/>
+		<vocation id="556-557"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="92" name="Daburu Rariatto" words="Daburu Rariatto" lvl="125" ninjutsu="60" taijutsu="0" mana="500" soul="0" prem="0" needtarget="1" range="3" aggressive="1" exhaustion="500" needlearn="0" script="bee/Daburu Rariatto.lua">
+		<vocation id="109-119"/>
+		<vocation id="556-557"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="93" name="Nana Ken Dansu" words="Nana Ken Dansu" lvl="150" ninjutsu="70" taijutsu="0" mana="600" soul="0" prem="0" needtarget="1" range="3" aggressive="1" exhaustion="500" needlearn="0" script="bee/Nana Ken Dansu.lua">
+		<vocation id="109-119"/>
+		<vocation id="556-557"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="94" name="Biju Hachimaki" words="Biju Hachimaki" lvl="200" ninjutsu="80" taijutsu="0" mana="700" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="bee/Biju Hachimaki.lua">
+		<vocation id="109-119"/>
+		<vocation id="556-557"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="95" name="Renzoku Bijudama" words="Renzoku Bijudama" lvl="250" ninjutsu="90" taijutsu="0" mana="800" soul="0" prem="0" needtarget="1" range="6" aggressive="1" exhaustion="500" needlearn="0" script="bee/Renzoku Bijudama.lua">
+		<vocation id="109-119"/>
+		<vocation id="556-557"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="96" name="Bijuudama" words="Bijuudama" lvl="300" ninjutsu="100" taijutsu="0" mana="1000" soul="0" prem="0" needtarget="1" range="6" aggressive="1" exhaustion="500" needlearn="0" script="bee/Bijuudama.lua">
+		<vocation id="109-119"/>
+		<vocation id="556-557"/>
+		<vocation id="999"/>
+	</instant>
+    <!-- Especiais Bee -->
+	<instant group="support" spellid="97" name="Akurobatto" words="Akurobatto" lvl="25" ninjutsu="20" taijutsu="0" mana="150" soul="2" prem="0" selftarget="1" aggressive="0" exhaustion="500" needlearn="0" script="bee/Akurobatto.lua">
+		<vocation id="5"/>
+		<vocation id="106-119"/>
+		<vocation id="556-557"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="98" name="Takoashi Bunshin no Jutsu" words="Takoashi Bunshin no Jutsu" lvl="50" ninjutsu="35" taijutsu="0" mana="250" soul="10" prem="0" needtarget="1" range="7" aggressive="1" exhaustion="500" needlearn="0" script="bee/Takoashi Bunshin no Jutsu.lua">
+		<vocation id="5"/>
+		<vocation id="106-119"/>
+		<vocation id="556-557"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="99" name="Raiton Akurobatto" words="Raiton Akurobatto" lvl="100" ninjutsu="60" taijutsu="0" mana="500" soul="4" prem="0" selftarget="1" aggressive="0" exhaustion="500" needlearn="0" script="bee/Raiton Akurobatto.lua">
+		<vocation id="109-119"/>
+		<vocation id="556-557"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="100" name="Okutopasu Horudo" words="Okutopasu Horudo" lvl="200" ninjutsu="80" taijutsu="0" mana="1000" soul="8" prem="1" needtarget="1" range="4" aggressive="1" exhaustion="500" needlearn="0" script="bee/Okutopasu Horudo.lua">
+		<vocation id="109-119"/>
+		<vocation id="556-557"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="healing" spellid="101" name="Hachibi Chikara" words="Hachibi Chikara" lvl="300" ninjutsu="100" taijutsu="0" mana="2000" soul="16" prem="1" aggressive="0" selftarget="1" exhaustion="500" needlearn="0" script="bee/Hachibi Chikara.lua">
+		<vocation id="109-119"/>
+		<vocation id="556-557"/>
+		<vocation id="999"/>
+	</instant>
+
+	<!-- Minato Jutsus -->
+	<instant group="attack" spellid="102" name="Hiraishin Kunai Kogeki" words="Hiraishin Kunai Kogeki" lvl="10" ninjutsu="5" taijutsu="0" mana="50" prem="0" needtarget="1" range="6" aggressive="1" exhaustion="500" needlearn="0" script="minato/Hiraishin Kunai Kogeki.lua">
+		<vocation id="6"/>
+		<vocation id="120-133"/>
+		<vocation id="558-559"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="103" name="Shuriken Kage Bunshin no Jutsu" words="Shuriken Kage Bunshin no Jutsu" lvl="75" ninjutsu="40" taijutsu="0" mana="300" prem="0" needtarget="1" range="6" aggressive="1" exhaustion="500" needlearn="0" script="minato/Shuriken Kage Bunshin no Jutsu.lua">
+		<vocation id="6"/>
+		<vocation id="120-133"/>
+		<vocation id="558-559"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="104" name="Rasen Senkou Chourinbu Kousanshiki" words="Rasen Senkou Chourinbu Kousanshiki" lvl="100" ninjutsu="50" taijutsu="0" mana="400" prem="0" needtarget="1" range="6" aggressive="1" exhaustion="500" needlearn="0" script="minato/Rasen Senkou Chourinbu Kousanshiki.lua">
+		<vocation id="123-133"/>
+		<vocation id="558-559"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="105" name="Kuchiyose Yatai Kuzushi no Jutsu" words="Kuchiyose Yatai Kuzushi no Jutsu" lvl="125" ninjutsu="60" taijutsu="0" mana="500" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="minato/Kuchiyose Yatai Kuzushi no Jutsu.lua">
+		<vocation id="123-133"/>
+		<vocation id="558-559"/>
+		<vocation id="355-365"/>
+		<vocation id="588-589"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="106" name="Shuriken Tajuu Kage Bunshin no Jutsu" words="Shuriken Tajuu Kage Bunshin no Jutsu" lvl="150" ninjutsu="70" taijutsu="0" mana="600" prem="0" needtarget="1" range="6" aggressive="1" exhaustion="500" needlearn="0" script="minato/Shuriken Tajuu Kage Bunshin no Jutsu.lua">
+		<vocation id="123-133"/>
+		<vocation id="558-559"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="107" name="Sealing Jutsu Reaper Death Seal" words="Sealing Jutsu Reaper Death Seal" lvl="200" ninjutsu="80" taijutsu="0" mana="700" prem="0" needtarget="1" range="3" aggressive="1" exhaustion="500" needlearn="0" script="minato/Sealing Jutsu Reaper Death Seal.lua">
+		<vocation id="123-133"/>
+		<vocation id="558-559"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="108" name="Senjutsu Rasengan" words="Senjutsu Rasengan" lvl="250" ninjutsu="90" taijutsu="0" mana="800" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="minato/Senjutsu Rasengan.lua">
+		<vocation id="123-133"/>
+		<vocation id="558-559"/>
+		<vocation id="999"/>
+	</instant>
+    <!-- Especiais Minato -->
+	<instant group="support" spellid="109" name="Kage Bunshin no Jutsu 1" words="Kage Bunshin no Jutsu 1" lvl="25" taijutsu="0" ninjutsu="20" mana="150" soul="2" prem="0" aggressive="0" exhaustion="500" needlearn="0" blockwalls="1" script="minato/Kage Bunshin no Jutsu 1.lua">
+		<vocation id="1"/>
+		<vocation id="50-55"/>
+		<vocation id="57"/>
+		<vocation id="59-61"/>
+		<vocation id="63"/>
+		<vocation id="548-549"/>
+		<vocation id="6"/>
+		<vocation id="120-133"/>
+		<vocation id="558-559"/>
+		<vocation id="22"/>
+		<vocation id="352-365"/>
+		<vocation id="588-589"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="110" name="Kage Bunshin no Jutsu 2" words="Kage Bunshin no Jutsu 2" lvl="25" taijutsu="0" ninjutsu="20" mana="300" soul="4" prem="0" aggressive="0" exhaustion="500" needlearn="0" blockwalls="1" script="minato/Kage Bunshin no Jutsu 2.lua">
+		<vocation id="1"/>
+		<vocation id="50-55"/>
+		<vocation id="57"/>
+		<vocation id="59-61"/>
+		<vocation id="63"/>
+		<vocation id="548-549"/>
+		<vocation id="6"/>
+		<vocation id="120-133"/>
+		<vocation id="558-559"/>
+		<vocation id="22"/>
+		<vocation id="352-365"/>
+		<vocation id="588-589"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="111" name="Kage Bunshin no Jutsu 3" words="Kage Bunshin no Jutsu 3" lvl="25" taijutsu="0" ninjutsu="20" mana="450" soul="6" prem="0" aggressive="0" exhaustion="500" needlearn="0" blockwalls="1" script="minato/Kage Bunshin no Jutsu 3.lua">
+		<vocation id="1"/>
+		<vocation id="50-55"/>
+		<vocation id="57"/>
+		<vocation id="59-61"/>
+		<vocation id="63"/>
+		<vocation id="548-549"/>
+		<vocation id="6"/>
+		<vocation id="120-133"/>
+		<vocation id="558-559"/>
+		<vocation id="22"/>
+		<vocation id="352-365"/>
+		<vocation id="588-589"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="112" name="Kage Bunshin no Jutsu 4" words="Kage Bunshin no Jutsu 4" lvl="25" taijutsu="0" ninjutsu="20" mana="600" soul="8" prem="0" aggressive="0" exhaustion="500" needlearn="0" blockwalls="1" script="minato/Kage Bunshin no Jutsu 4.lua">
+		<vocation id="1"/>
+		<vocation id="50-55"/>
+		<vocation id="57"/>
+		<vocation id="59-61"/>
+		<vocation id="63"/>
+		<vocation id="548-549"/>
+		<vocation id="6"/>
+		<vocation id="120-133"/>
+		<vocation id="558-559"/>
+		<vocation id="22"/>
+		<vocation id="352-365"/>
+		<vocation id="588-589"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="113" name="Chakra Sense" words="Chakra Sense" lvl="50" ninjutsu="35" taijutsu="0" mana="250" soul="0" prem="0" params="1" playernameparam="1" aggressive="0" exhaustion="500" needlearn="0" script="minato/Chakra Sense.lua">
+		<vocation id="6"/>
+		<vocation id="120-133"/>
+		<vocation id="558-559"/>
+		<vocation id="17"/>
+		<vocation id="282-295"/>
+		<vocation id="578-579"/>
+		<vocation id="27"/>
+		<vocation id="422-435"/>
+		<vocation id="598-599"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="114" name="Hiraishin no Jutsu Seal 1" words="Hiraishin no Jutsu Seal 1" lvl="100" ninjutsu="60" taijutsu="0" mana="0" soul="0" prem="0" aggressive="0" exhaustion="500" needlearn="0" script="minato/Hiraishin no Jutsu Seal 1.lua">
+		<vocation id="123-133"/>
+		<vocation id="558-559"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="115" name="Hiraishin no Jutsu Seal 2" words="Hiraishin no Jutsu Seal 2" lvl="100" ninjutsu="60" taijutsu="0" mana="0" soul="0" prem="1" aggressive="0" exhaustion="500" needlearn="0" script="minato/Hiraishin no Jutsu Seal 2.lua">
+		<vocation id="123-133"/>
+		<vocation id="558-559"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="116" name="Hiraishin no Jutsu Seal 3" words="Hiraishin no Jutsu Seal 3" lvl="100" ninjutsu="60" taijutsu="0" mana="0" soul="0" prem="1" aggressive="0" exhaustion="500" needlearn="0" script="minato/Hiraishin no Jutsu Seal 3.lua">
+		<vocation id="123-133"/>
+		<vocation id="558-559"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="117" name="Hiraishin no Jutsu 1" words="Hiraishin no Jutsu 1" lvl="100" ninjutsu="60" taijutsu="0" mana="500" soul="8" prem="0" aggressive="0" exhaustion="500" needlearn="0" script="minato/Hiraishin no Jutsu 1.lua">
+		<vocation id="123-133"/>
+		<vocation id="558-559"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="118" name="Hiraishin no Jutsu 2" words="Hiraishin no Jutsu 2" lvl="100" ninjutsu="60" taijutsu="0" mana="500" soul="8" prem="1" aggressive="0" exhaustion="500" needlearn="0" script="minato/Hiraishin no Jutsu 2.lua">
+		<vocation id="123-133"/>
+		<vocation id="558-559"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="119" name="Hiraishin no Jutsu 3" words="Hiraishin no Jutsu 3" lvl="100" ninjutsu="60" taijutsu="0" mana="500" soul="8" prem="1" aggressive="0" exhaustion="500" needlearn="0" script="minato/Hiraishin no Jutsu 3.lua">
+		<vocation id="123-133"/>
+		<vocation id="558-559"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="120" name="Hiraishin Ni No Dan Seal" words="Hiraishin Ni No Dan Seal" lvl="200" ninjutsu="80" taijutsu="0" mana="0" soul="8" prem="1" needtarget="1" range="1" aggressive="1" exhaustion="500" needlearn="0" script="minato/Hiraishin Ni No Dan Seal.lua">
+		<vocation id="123-133"/>
+		<vocation id="558-559"/>
+		<vocation id="397-407"/>
+		<vocation id="594-595"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="121" name="Hiraishin Ni No Dan" words="Hiraishin Ni No Dan" lvl="200" ninjutsu="80" taijutsu="0" mana="1000" soul="16" prem="1" needtarget="0" range="5" aggressive="1" exhaustion="500" needlearn="0" script="minato/Hiraishin Ni No Dan.lua">
+		<vocation id="123-133"/>
+		<vocation id="558-559"/>
+		<vocation id="397-407"/>
+		<vocation id="594-595"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="122" name="Goshun Mawashi no Jutsu" words="Goshun Mawashi no Jutsu" lvl="300" ninjutsu="100" taijutsu="0" mana="2000" soul="16" prem="1" needtarget="1" range="5" aggressive="1" exhaustion="500" needlearn="0" script="minato/Goshun Mawashi no Jutsu.lua">
+		<vocation id="123-133"/>
+		<vocation id="558-559"/>
+		<vocation id="397-407"/>
+		<vocation id="594-595"/>
+		<vocation id="999"/>
+	</instant>
+
+	<!-- Kakashi Jutsus -->
+	<instant group="attack" spellid="123" name="Doton Shinju Zanshu no Jutsu" words="Doton Shinju Zanshu no Jutsu" lvl="20" ninjutsu="15" taijutsu="0" mana="100" prem="0" needtarget="1" range="4" aggressive="1" exhaustion="500" needlearn="0" script="kakashi/Doton Shinju Zanshu no Jutsu.lua">
+		<vocation id="7"/>
+		<vocation id="134-147"/>
+		<vocation id="560-561"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="124" name="Raikiri" words="Raikiri" lvl="50" ninjutsu="30" taijutsu="0" mana="200" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="kakashi/Raikiri.lua">
+		<vocation id="7"/>
+		<vocation id="134-147"/>
+		<vocation id="560-561"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="125" name="Suiton Suiryudan no Jutsu" words="Suiton Suiryudan no Jutsu" lvl="75" ninjutsu="40" taijutsu="0" mana="300" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="kakashi/Suiton Suiryudan no Jutsu.lua">
+		<vocation id="7"/>
+		<vocation id="134-147"/>
+		<vocation id="560-561"/>
+        <vocation id="14"/>
+       	<vocation id="240-253"/>
+		<vocation id="572-573"/>
+		<vocation id="21"/>
+		<vocation id="338-351"/>
+		<vocation id="586-587"/>
+		<vocation id="25"/>
+		<vocation id="394-407"/>
+		<vocation id="594-595"/>
+		<vocation id="26"/>
+		<vocation id="408-421"/>
+		<vocation id="596-597"/>
+		<vocation id="32"/>
+		<vocation id="492-505"/>
+		<vocation id="608-609"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="126" name="Magen Narakumi no Jutsu" words="Magen Narakumi no Jutsu" lvl="100" ninjutsu="50" taijutsu="0" mana="400" prem="0" needtarget="1" range="4" aggressive="1" exhaustion="500" needlearn="0" script="kakashi/Magen Narakumi no Jutsu.lua">
+		<vocation id="137-147"/>
+		<vocation id="560-561"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="127" name="Suiton Suijinheki" words="Suiton Suijinheki" lvl="125" ninjutsu="60" taijutsu="0" mana="500" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="kakashi/Suiton Suijinheki.lua">
+		<vocation id="137-147"/>
+		<vocation id="560-561"/>
+		<vocation id="397-407"/>
+		<vocation id="594-595"/>
+		<vocation id="467-477"/>
+		<vocation id="604-605"/>
+		<vocation id="32"/>
+		<vocation id="492-505"/>
+		<vocation id="608-609"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="128" name="Raiju Hashiri no Jutsu" words="Raiju Hashiri no Jutsu" lvl="150" ninjutsu="70" taijutsu="0" mana="600" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="kakashi/Raiju Hashiri no Jutsu.lua">
+		<vocation id="137-147"/>
+		<vocation id="560-561"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="129" name="Kamui" words="Kamui" lvl="200" ninjutsu="80" taijutsu="0" mana="700" prem="0" needtarget="1" range="6" aggressive="1" exhaustion="500" needlearn="0" script="kakashi/Kamui.lua">
+		<vocation id="137-147"/>
+		<vocation id="560-561"/>
+		<vocation id="439-449"/>
+		<vocation id="600-601"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="130" name="Cho Raikiri" words="Cho Raikiri" lvl="250" ninjutsu="90" taijutsu="0" mana="800" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="kakashi/Cho Raikiri.lua">
+		<vocation id="137-145"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="131" name="Raiden" words="Raiden" lvl="300" ninjutsu="100" taijutsu="0" mana="1000" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="kakashi/Raiden.lua">
+		<vocation id="137-145"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="132" name="Kamui Shuriken" words="Kamui Shuriken" lvl="250" ninjutsu="90" taijutsu="0" mana="800" prem="0" needtarget="1" range="6" aggressive="1" exhaustion="500" needlearn="0" script="kakashi/Kamui Shuriken.lua">
+		<vocation id="146-147"/>
+		<vocation id="560-561"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="133" name="Kamui Raikiri" words="Kamui Raikiri" lvl="300" ninjutsu="100" taijutsu="0" mana="1000" prem="0" needtarget="1" range="6" aggressive="1" exhaustion="500" needlearn="0" script="kakashi/Kamui Raikiri.lua">
+		<vocation id="146-147"/>
+		<vocation id="560-561"/>
+		<vocation id="999"/>
+	</instant>
+    <!-- Especiais Kakashi -->
+	<instant group="support" spellid="134" name="Pakkun Sense" words="Pakkun Sense" lvl="50" ninjutsu="35" taijutsu="0" mana="250" soul="0" prem="0" params="1" playernameparam="1" aggressive="0" exhaustion="500" needlearn="0" script="kakashi/Pakkun Sense.lua">
+		<vocation id="7"/>
+		<vocation id="134-147"/>
+		<vocation id="560-561"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="135" name="Doton Doryu Heki" words="Doton Doryu Heki" lvl="100" ninjutsu="60" taijutsu="0" mana="500" soul="8" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="kakashi/Doton Doryu Heki.lua">
+		<vocation id="137-147"/>
+		<vocation id="560-561"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="136" name="Kamui Chikara" words="Kamui Chikara" lvl="300" ninjutsu="100" taijutsu="0" mana="2000" soul="16" prem="1" selftarget="1" aggressive="0" exhaustion="500" needlearn="0" script="kakashi/Kamui Chikara.lua">
+		<vocation id="137-147"/>
+		<vocation id="560-561"/>
+		<vocation id="999"/>
+	</instant>
+
+	<!-- Lee Jutsus -->
+    <!-- Especiais Lee -->
+
+	<!-- Neji Jutsus -->
+	<instant group="attack" spellid="150" name="Juuken" words="Juuken" lvl="10" ninjutsu="10" taijutsu="0" mana="50" prem="0" needtarget="1" range="1" aggressive="1" exhaustion="500" needlearn="0" script="neji/Juuken.lua">
+		<vocation id="9"/>
+		<vocation id="170-183"/>
+		<vocation id="562-563"/>
+		<vocation id="13"/>
+		<vocation id="226-239"/>
+		<vocation id="570-571"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="151" name="Juukenpou Ichigekishin" words="Juukenpou Ichigekishin" lvl="20" ninjutsu="15" taijutsu="0" mana="100" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="neji/Juukenpou Ichigekishin.lua">
+		<vocation id="9"/>
+		<vocation id="170-183"/>
+		<vocation id="562-563"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="152" name="Hakkeshou Kaiten" words="Hakkeshou Kaiten" lvl="50" ninjutsu="30" taijutsu="0" mana="200" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="neji/Hakkeshou Kaiten.lua">
+		<vocation id="9"/>
+		<vocation id="170-183"/>
+		<vocation id="562-563"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="153" name="Hakke Rokujuuyonshou" words="Hakke Rokujuuyonshou" lvl="75" ninjutsu="40" taijutsu="0" mana="300" prem="0" needtarget="1" range="1" aggressive="1" exhaustion="500" needlearn="0" script="neji/Hakke Rokujuuyonshou.lua">
+		<vocation id="9"/>
+		<vocation id="170-183"/>
+		<vocation id="562-563"/>
+		<vocation id="13"/>
+		<vocation id="226-239"/>
+		<vocation id="570-571"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="154" name="Hakke Kuushou" words="Hakke Kuushou" lvl="100" ninjutsu="50" taijutsu="0" mana="400" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="neji/Hakke Kuushou.lua">
+		<vocation id="173-183"/>
+		<vocation id="562-563"/>
+		<vocation id="229-239"/>
+		<vocation id="570-571"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="155" name="Kaiten" words="Kaiten" lvl="125" ninjutsu="60" taijutsu="0" mana="500" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="neji/Kaiten.lua">
+		<vocation id="173-183"/>
+		<vocation id="562-563"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="156" name="Hakke Hyakunijuuhachishou" words="Hakke Hyakunijuuhachishou" lvl="150" ninjutsu="70" taijutsu="0" mana="600" prem="0" needtarget="1" range="1" aggressive="1" exhaustion="500" needlearn="0" script="neji/Hakke Hyakunijuuhachishou.lua">
+		<vocation id="173-183"/>
+		<vocation id="562-563"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="157" name="Hakke Hasangeki" words="Hakke Hasangeki" lvl="200" ninjutsu="80" taijutsu="0" mana="700" prem="0" needtarget="1" range="1" aggressive="1" exhaustion="500" needlearn="0" script="neji/Hakke Hasangeki.lua">
+		<vocation id="173-183"/>
+		<vocation id="562-563"/>
+		<vocation id="229-239"/>
+		<vocation id="570-571"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="158" name="Hakke Sho Kuushou" words="Hakke Sho Kuushou" lvl="250" ninjutsu="90" taijutsu="0" mana="800" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="neji/Hakke Sho Kuushou.lua">
+		<vocation id="173-183"/>
+		<vocation id="562-563"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="159" name="Hakke Kuhekisho" words="Hakke Kuhekisho" lvl="300" ninjutsu="100" taijutsu="0" mana="1000" prem="0" needtarget="1" range="3" aggressive="1" exhaustion="500" needlearn="0" script="neji/Hakke Kuhekisho.lua">
+		<vocation id="173-183"/>
+		<vocation id="562-563"/>
+		<vocation id="999"/>
+	</instant>
+    <!-- Especiais Neji -->
+	<instant group="support" spellid="160" name="Byakugan" words="Byakugan" lvl="25" ninjutsu="20" taijutsu="0" mana="150" soul="2" prem="0" selftarget="1" aggressive="0" exhaustion="500" needlearn="0" script="neji/Byakugan.lua">
+		<vocation id="9"/>
+		<vocation id="170-183"/>
+		<vocation id="562-563"/>
+		<vocation id="13"/>
+		<vocation id="226-239"/>
+		<vocation id="570-571"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="161" name="Byakugan Sense" words="Byakugan Sense" lvl="50" ninjutsu="35" taijutsu="0" mana="250" soul="0" prem="0" params="1" playernameparam="1" aggressive="0" exhaustion="500" needlearn="0" script="neji/Byakugan Sense.lua">
+		<vocation id="9"/>
+		<vocation id="170-183"/>
+		<vocation id="562-563"/>
+		<vocation id="13"/>
+		<vocation id="226-239"/>
+		<vocation id="570-571"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="162" name="Tenketsu" words="Tenketsu" lvl="100" ninjutsu="60" taijutsu="0" mana="500" soul="6" prem="0" needtarget="1" range="1" aggressive="1" exhaustion="500" needlearn="0" script="neji/Tenketsu.lua">
+		<vocation id="173-183"/>
+		<vocation id="562-563"/>
+		<vocation id="229-239"/>
+		<vocation id="570-571"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="163" name="Kaiten Def" words="Kaiten Def" lvl="200" ninjutsu="80" taijutsu="0" mana="1000" soul="16" prem="1" selftarget="1" aggressive="0" exhaustion="500" needlearn="0" script="neji/Kaiten Def.lua">
+		<vocation id="173-183"/>
+		<vocation id="562-563"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="164" name="Tenketsu Rokujuuyonshou" words="Tenketsu Rokujuuyonshou" lvl="300" ninjutsu="100" taijutsu="0" mana="2000" soul="6" prem="1" needtarget="1" range="1" aggressive="1" exhaustion="500" needlearn="0" script="neji/Tenketsu Rokujuuyonshou.lua">
+		<vocation id="173-183"/>
+		<vocation id="562-563"/>
+		<vocation id="229-239"/>
+		<vocation id="570-571"/>
+		<vocation id="999"/>
+	</instant>
+
+	<!-- Tenten Jutsus -->
+	<instant group="attack" spellid="165" name="Fuma Shuriken" words="Fuma Shuriken" lvl="50" ninjutsu="20" taijutsu="0" mana="200" prem="0" needtarget="1" range="6" aggressive="1" exhaustion="500" needlearn="0" script="tenten/Fuma Shuriken.lua">
+		<vocation id="10"/>
+		<vocation id="184-197"/>
+		<vocation id="564-565"/>
+		<vocation id="28"/>
+		<vocation id="436-449"/>
+		<vocation id="600-601"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="166" name="Kusarigama" words="Kusarigama" lvl="75" ninjutsu="40" taijutsu="0" mana="300" prem="0" needtarget="1" range="4" aggressive="1" exhaustion="500" needlearn="0" script="tenten/Kusarigama.lua">
+		<vocation id="10"/>
+		<vocation id="184-197"/>
+		<vocation id="564-565"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="167" name="Shobu" words="Shobu" lvl="100" ninjutsu="50" taijutsu="0" mana="400" prem="0" needtarget="1" range="6" aggressive="1" exhaustion="500" needlearn="0" script="tenten/Shobu.lua">
+		<vocation id="187-197"/>
+		<vocation id="564-565"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="168" name="Jidanda" words="Jidanda" lvl="125" ninjutsu="60" taijutsu="0" mana="500" prem="0" needtarget="1" range="5" aggressive="1" exhaustion="500" needlearn="0" script="tenten/Jidanda.lua">
+		<vocation id="187-197"/>
+		<vocation id="564-565"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="169" name="Soshoryu" words="Soshoryu" lvl="150" ninjutsu="70" taijutsu="0" mana="600" prem="0" needtarget="1" range="6" aggressive="1" exhaustion="500" needlearn="0" script="tenten/Soshoryu.lua">
+		<vocation id="187-197"/>
+		<vocation id="564-565"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="170" name="Sugu Tensasai" words="Sugu Tensasai" lvl="200" ninjutsu="80" taijutsu="0" mana="700" prem="0" needtarget="1" range="6" aggressive="1" exhaustion="500" needlearn="0" script="tenten/Sugu Tensasai.lua">
+		<vocation id="187-197"/>
+		<vocation id="564-565"/>
+		<vocation id="999"/>
+	</instant>
+    <instant group="attack" spellid="171" name="Bashosen Kaze no Maki" words="Bashosen Kaze no Maki" lvl="250" ninjutsu="90" taijutsu="0" mana="800" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="tenten/Bashosen Kaze no Maki.lua">
+		<vocation id="187-197"/>
+		<vocation id="564-565"/>
+		<vocation id="999"/>
+	</instant>
+    <instant group="attack" spellid="172" name="Bakuryugeki" words="Bakuryugeki" lvl="300" ninjutsu="100" taijutsu="0" mana="1000" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="tenten/Bakuryugeki.lua">
+		<vocation id="187-197"/>
+		<vocation id="564-565"/>
+		<vocation id="999"/>
+	</instant>
+    <!-- Especiais Tenten -->
+
+	<!-- Kiba Jutsus -->
+    <instant group="attack" spellid="181" name="Tsuuga" words="Tsuuga" lvl="20" ninjutsu="15" taijutsu="0" mana="100" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="kiba/Tsuuga.lua">
+		<vocation id="11"/>
+		<vocation id="198-211"/>
+		<vocation id="566-567"/>
+		<vocation id="999"/>
+	</instant>
+    <instant group="attack" spellid="182" name="Dynamic Tsuuga" words="Dynamic Tsuuga" lvl="50" ninjutsu="30" taijutsu="0" mana="200" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="kiba/Dynamic Tsuuga.lua">
+		<vocation id="11"/>
+		<vocation id="198-211"/>
+		<vocation id="566-567"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="183" name="Cho Tsuuga" words="Cho Tsuuga" lvl="75" ninjutsu="40" taijutsu="0" mana="300" prem="0" needtarget="1" range="2" aggressive="1" exhaustion="500" needlearn="0" script="kiba/Cho Tsuuga.lua">
+		<vocation id="11"/>
+		<vocation id="198-211"/>
+		<vocation id="566-567"/>
+		<vocation id="999"/>
+	</instant>
+    <instant group="attack" spellid="184" name="Gatsuuga" words="Gatsuuga" lvl="100" ninjutsu="50" taijutsu="0" mana="400" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="kiba/Gatsuuga.lua">
+		<vocation id="201-211"/>
+		<vocation id="566-567"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="185" name="Dynamic Marking" words="Dynamic Marking" lvl="125" ninjutsu="60" taijutsu="0" mana="500" prem="0" needtarget="1" range="6" aggressive="1" exhaustion="500" needlearn="0" script="kiba/Dynamic Marking.lua">
+		<vocation id="201-211"/>
+		<vocation id="566-567"/>
+		<vocation id="999"/>
+	</instant>
+    <instant group="attack" spellid="186" name="Garouga" words="Garouga" lvl="150" ninjutsu="70" taijutsu="0" mana="600" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="kiba/Garouga.lua">
+		<vocation id="201-211"/>
+		<vocation id="566-567"/>
+		<vocation id="999"/>
+	</instant>
+    <instant group="attack" spellid="187" name="Dynamic Garouga" words="Dynamic Garouga" lvl="200" ninjutsu="80" taijutsu="0" mana="700" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="kiba/Dynamic Garouga.lua">
+		<vocation id="201-211"/>
+		<vocation id="566-567"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="188" name="Cho Garouga" words="Cho Garouga" lvl="250" ninjutsu="90" taijutsu="0" mana="800" prem="0" needtarget="1" range="4" aggressive="1" exhaustion="500" needlearn="0" script="kiba/Cho Garouga.lua">
+		<vocation id="201-211"/>
+		<vocation id="566-567"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="189" name="Jinjuu Couhenka" words="Jinjuu Couhenka" lvl="300" ninjutsu="100" taijutsu="0" mana="1000" prem="0" needtarget="1" range="4" aggressive="1" exhaustion="500" needlearn="0" script="kiba/Jinjuu Couhenka.lua">
+		<vocation id="201-211"/>
+		<vocation id="566-567"/>
+		<vocation id="999"/>
+	</instant>
+    <!-- Especiais Kiba -->
+	<instant group="support" spellid="190" name="Akamaru" words="Akamaru" lvl="25" ninjutsu="20" taijutsu="0" mana="150" soul="2" prem="0" selftarget="1" aggressive="0" exhaustion="500" needlearn="0" script="kiba/Akamaru.lua">
+		<vocation id="11"/>
+		<vocation id="198-211"/>
+		<vocation id="566-567"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="191" name="Sense" words="Sense" lvl="50" ninjutsu="35" taijutsu="0" mana="250" soul="0" prem="0" params="1" playernameparam="1" aggressive="0" exhaustion="500" needlearn="0" script="kiba/Sense.lua">
+		<vocation id="11"/>
+		<vocation id="198-211"/>
+		<vocation id="566-567"/>
+		<vocation id="26"/>
+		<vocation id="408-421"/>
+		<vocation id="596-597"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="192" name="Shikyaku no Jutsu" words="Shikyaku no Jutsu" lvl="100" ninjutsu="60" taijutsu="0" mana="500" soul="8" prem="0" selftarget="1" aggressive="0" exhaustion="500" needlearn="0" script="kiba/Shikyaku no Jutsu.lua">
+		<vocation id="201-211"/>
+		<vocation id="566-567"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="193" name="Jujin Bunshin" words="Jujin Bunshin" lvl="200" ninjutsu="80" taijutsu="0" mana="1000" soul="12" prem="1" selftarget="1" aggressive="0" exhaustion="500" needlearn="0" script="kiba/Jujin Bunshin.lua">
+		<vocation id="201-211"/>
+		<vocation id="566-567"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="194" name="Jinju Kongo Henge Santoro" words="Jinju Kongo Henge Santoro" lvl="300" ninjutsu="100" taijutsu="0" mana="2000" soul="16" prem="1" needtarget="1" range="4" aggressive="1" exhaustion="500" needlearn="0" script="kiba/Jinju Kongo Henge Santoro.lua">
+		<vocation id="201-211"/>
+		<vocation id="566-567"/>
+		<vocation id="999"/>
+	</instant>
+
+	<!-- Shino Jutsus -->
+	<instant group="attack" spellid="195" name="Busui no Jin" words="Busui no Jin" lvl="20" ninjutsu="15" taijutsu="0" mana="100" prem="0" needtarget="1" range="6" aggressive="1" exhaustion="500" needlearn="0" script="shino/Busui no Jin.lua">
+		<vocation id="12"/>
+		<vocation id="212-225"/>
+		<vocation id="568-569"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="196" name="Mushi Kogeki" words="Mushi Kogeki" lvl="50" ninjutsu="30" taijutsu="0" mana="200" prem="0" needtarget="1" range="6" aggressive="1" exhaustion="500" needlearn="0" script="shino/Mushi Kogeki.lua">
+		<vocation id="12"/>
+		<vocation id="212-225"/>
+		<vocation id="568-569"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="197" name="Kikaichu no Jutsu" words="Kikaichu no Jutsu" lvl="75" ninjutsu="40" taijutsu="0" mana="300" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="shino/Kikaichu no Jutsu.lua">
+		<vocation id="12"/>
+		<vocation id="212-225"/>
+		<vocation id="568-569"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="198" name="Mushidama" words="Mushidama" lvl="100" ninjutsu="50" taijutsu="0" mana="400" prem="0" needtarget="1" range="5" aggressive="1" exhaustion="500" needlearn="0" script="shino/Mushidama.lua">
+		<vocation id="215-225"/>
+		<vocation id="568-569"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="199" name="Mushi Kui" words="Mushi Kui" lvl="125" ninjutsu="60" taijutsu="0" mana="500" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="shino/Mushi Kui.lua">
+		<vocation id="215-225"/>
+		<vocation id="568-569"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="200" name="Mushi Kame no Jutsu" words="Mushi Kame no Jutsu" lvl="150" ninjutsu="70" taijutsu="0" mana="600" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="shino/Mushi Kame no Jutsu.lua">
+		<vocation id="215-225"/>
+		<vocation id="568-569"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="201" name="Hijutsu Mushidama" words="Hijutsu Mushidama" lvl="200" ninjutsu="80" taijutsu="0" mana="700" prem="0" needtarget="1" range="5" aggressive="1" exhaustion="500" needlearn="0" script="shino/Hijutsu Mushidama.lua">
+		<vocation id="215-225"/>
+		<vocation id="568-569"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="201" name="Mushi Jamingu no Jutsu" words="Mushi Jamingu no Jutsu" lvl="250" ninjutsu="90" taijutsu="0" mana="800" prem="0" needtarget="1" range="6" aggressive="1" exhaustion="500" needlearn="0" script="shino/Mushi Jamingu no Jutsu.lua">
+		<vocation id="215-225"/>
+		<vocation id="568-569"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="201" name="Kidachuu Mushikui" words="Kidachuu Mushikui" lvl="300" ninjutsu="100" taijutsu="0" mana="1000" prem="0" needtarget="1" range="6" aggressive="1" exhaustion="500" needlearn="0" script="shino/Kidachuu Mushikui.lua">
+		<vocation id="215-225"/>
+		<vocation id="568-569"/>
+		<vocation id="999"/>
+	</instant>
+    <!-- Especiais Shino -->
+	<instant group="support" spellid="202" name="Mushi Sense" words="Mushi Sense" lvl="25" ninjutsu="20" taijutsu="0" mana="150" soul="0" prem="0" params="1" playernameparam="1" aggressive="0" exhaustion="500" needlearn="0" script="shino/Mushi Sense.lua">
+		<vocation id="12"/>
+		<vocation id="212-225"/>
+		<vocation id="568-569"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="203" name="Hijutsu Mushiyose" words="Hijutsu Mushiyose" lvl="50" ninjutsu="35" taijutsu="0" mana="250" soul="4" prem="0" selftarget="1" aggressive="0" exhaustion="500" needlearn="0" script="shino/Hijutsu Mushiyose.lua">
+		<vocation id="12"/>
+		<vocation id="212-225"/>
+		<vocation id="568-569"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="204" name="Mushi Kanchi" words="Mushi Kanchi" lvl="100" ninjutsu="60" taijutsu="0" mana="500" soul="15" prem="0" needtarget="1" range="5" aggressive="1" exhaustion="500" needlearn="0" script="shino/Mushi Kanchi.lua">
+		<vocation id="215-225"/>
+		<vocation id="568-569"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="205" name="Hijutsu Mushimayu" words="Hijutsu Mushimayu" lvl="200" ninjutsu="80" taijutsu="0" mana="1000" soul="12" prem="1" selftarget="1" aggressive="0" exhaustion="500" needlearn="0" script="shino/Hijutsu Mushimayu.lua">
+		<vocation id="215-225"/>
+		<vocation id="568-569"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="206" name="Kikaichu" words="Kikaichu" lvl="300" ninjutsu="100" taijutsu="0" mana="1000" soul="16" prem="1" needtarget="1" range="5" aggressive="1" exhaustion="500" needlearn="0" script="shino/Kikaichu.lua">
+		<vocation id="215-225"/>
+		<vocation id="568-569"/>
+		<vocation id="999"/>
+	</instant>
+
+	<!-- Hinata Jutsus -->
+	<instant group="attack" spellid="207" name="Shotei" words="Shotei" lvl="20" ninjutsu="15" taijutsu="0" mana="100" prem="0" needtarget="1" range="6" aggressive="1" exhaustion="500" needlearn="0" script="hinata/Shotei.lua">
+		<vocation id="13"/>
+		<vocation id="226-239"/>
+		<vocation id="570-571"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="208" name="Hakke SanjuniSho" words="Hakke SanjuniSho" lvl="50" ninjutsu="30" taijutsu="0" mana="200" prem="0" needtarget="1" range="1" aggressive="1" exhaustion="500" needlearn="0" script="hinata/Hakke SanjuniSho.lua">
+		<vocation id="13"/>
+		<vocation id="226-239"/>
+		<vocation id="570-571"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="209" name="Shugohakke RokujuyonSho" words="Shugohakke RokujuyonSho" lvl="125" ninjutsu="60" taijutsu="0" mana="500" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="hinata/Shugohakke RokujuyonSho.lua">
+		<vocation id="229-239"/>
+		<vocation id="570-571"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="210" name="Mizu Hari" words="Mizu Hari" lvl="150" ninjutsu="70" taijutsu="0" mana="600" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="hinata/Mizu Hari.lua">
+		<vocation id="229-239"/>
+		<vocation id="570-571"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="211" name="Juho Soshiken" words="Juho Soshiken" lvl="250" ninjutsu="90" taijutsu="0" mana="800" prem="0" needtarget="1" range="1" aggressive="1" exhaustion="500" needlearn="0" script="hinata/Juho Soshiken.lua">
+		<vocation id="229-239"/>
+		<vocation id="570-571"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="212" name="Juho Soshiken RokujuyonSho" words="Juho Soshiken RokujuyonSho" lvl="300" ninjutsu="100" taijutsu="0" mana="1000" prem="0" needtarget="1" range="1" aggressive="1" exhaustion="500" needlearn="0" script="hinata/Juho Soshiken RokujuyonSho.lua">
+		<vocation id="229-239"/>
+		<vocation id="570-571"/>
+		<vocation id="999"/>
+	</instant>
+    <!-- Especiais Hinata -->
+	<instant group="support" spellid="213" name="Shugohakke" words="Shugohakke" lvl="200" ninjutsu="80" taijutsu="0" mana="1000" soul="12" prem="1" selftarget="1" aggressive="0" exhaustion="500" needlearn="0" script="hinata/Shugohakke.lua">
+		<vocation id="229-239"/>
+		<vocation id="570-571"/>
+		<vocation id="999"/>
+	</instant>
+
+	<!-- Yamato Jutsus -->
+	<instant group="attack" spellid="214" name="Doton Doryuso" words="Doton Doryuso" lvl="10" ninjutsu="5" taijutsu="0" mana="50" prem="0" needtarget="1" range="4" aggressive="1" exhaustion="500" needlearn="0" script="yamato/Doton Doryuso.lua">
+        <vocation id="14"/>
+       	<vocation id="240-253"/>
+		<vocation id="572-573"/>
+		<vocation id="26"/>
+		<vocation id="408-421"/>
+		<vocation id="596-597"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="215" name="Suiton Hahonryu" words="Suiton Hahonryu" lvl="20" ninjutsu="15" taijutsu="0" mana="100" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="yamato/Suiton Hahonryu.lua">
+        <vocation id="14"/>
+       	<vocation id="240-253"/>
+		<vocation id="572-573"/>
+		<vocation id="26"/>
+		<vocation id="408-421"/>
+		<vocation id="596-597"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="216" name="Mokuton Daijurin no Jutsu" words="Mokuton Daijurin no Jutsu" lvl="50" ninjutsu="30" taijutsu="0" mana="200" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="yamato/Mokuton Daijurin no Jutsu.lua">
+        <vocation id="14"/>
+       	<vocation id="240-253"/>
+		<vocation id="572-573"/>
+		<vocation id="26"/>
+		<vocation id="408-421"/>
+		<vocation id="596-597"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="217" name="Suiton Suihachi" words="Suiton Suihachi" lvl="100" ninjutsu="50" taijutsu="0" mana="400" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="yamato/Suiton Suihachi.lua">
+       	<vocation id="243-253"/>
+		<vocation id="572-573"/>
+		<vocation id="495-505"/>
+		<vocation id="608-609"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="218" name="Mokuton Jukai Heki" words="Mokuton Jukai Heki" lvl="125" ninjutsu="60" taijutsu="0" mana="500" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="yamato/Mokuton Jukai Heki.lua">
+       	<vocation id="243-253"/>
+		<vocation id="572-573"/>
+		<vocation id="439-449"/>
+		<vocation id="600-601"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="219" name="Mokuton Mokusatsu Shibari no Jutsu" words="Mokuton Mokusatsu Shibari no Jutsu" lvl="150" ninjutsu="70" taijutsu="0" mana="600" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="yamato/Mokuton Mokusatsu Shibari no Jutsu.lua">
+       	<vocation id="243-253"/>
+		<vocation id="572-573"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="220" name="Mokuton Shichuro no Jutsu" words="Mokuton Shichuro no Jutsu" lvl="200" ninjutsu="80" taijutsu="0" mana="700" prem="0" needtarget="1" range="4" aggressive="1" exhaustion="500" needlearn="0" script="yamato/Mokuton Shichuro no Jutsu.lua">
+       	<vocation id="243-253"/>
+		<vocation id="572-573"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="221" name="Mokuton Jubaku Eiso" words="Mokuton Jubaku Eiso" lvl="250" ninjutsu="90" taijutsu="0" mana="800" prem="0" needtarget="1" range="4" aggressive="1" exhaustion="500" needlearn="0" script="yamato/Mokuton Jubaku Eiso.lua">
+       	<vocation id="243-253"/>
+		<vocation id="572-573"/>
+		<vocation id="411-421"/>
+		<vocation id="596-597"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="222" name="Mokuton Jukai Kotan" words="Mokuton Jukai Kotan" lvl="300" ninjutsu="100" taijutsu="0" mana="1000" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="yamato/Mokuton Jukai Kotan.lua">
+       	<vocation id="243-253"/>
+		<vocation id="572-573"/>
+		<vocation id="411-421"/>
+		<vocation id="596-597"/>
+		<vocation id="425-435"/>
+		<vocation id="598-599"/>
+		<vocation id="999"/>
+	</instant>
+    <!-- Especiais Yamato -->
+	<instant group="support" spellid="223" name="Mokuton Bunshin no Jutsu" words="Mokuton Bunshin no Jutsu" lvl="25" ninjutsu="20" taijutsu="0" mana="150" soul="0" prem="0" selftarget="1" aggressive="0" exhaustion="500" needlearn="0" script="yamato/Mokuton Bunshin no Jutsu.lua">
+		<vocation id="14"/>
+		<vocation id="240-253"/>
+		<vocation id="572-573"/>
+		<vocation id="26"/>
+		<vocation id="408-421"/>
+		<vocation id="596-597"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="224" name="Mokuton Mokujoheki" words="Mokuton Mokujoheki" lvl="50" ninjutsu="35" taijutsu="0" mana="250" soul="4" prem="0" selftarget="1" aggressive="0" exhaustion="500" needlearn="0" script="yamato/Mokuton Mokujoheki.lua">
+		<vocation id="14"/>
+		<vocation id="240-253"/>
+		<vocation id="572-573"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="225" name="Jubaku Eiso" words="Jubaku Eiso" lvl="100" ninjutsu="60" taijutsu="0" mana="500" soul="8" prem="0" needtarget="1" range="5" aggressive="1" exhaustion="500" needlearn="0" script="yamato/Jubaku Eiso.lua">
+       	<vocation id="243-253"/>
+		<vocation id="572-573"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="226" name="Mokuton no Jutsu" words="Mokuton no Jutsu" lvl="200" ninjutsu="90" taijutsu="0" mana="1000" soul="8" prem="1" selftarget="1" aggressive="0" exhaustion="500" needlearn="0" script="yamato/Mokuton no Jutsu.lua">
+	   	<vocation id="243-253"/>
+		<vocation id="572-573"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="227" name="Chiyu no Chikara" words="Chiyu no Chikara" lvl="300" ninjutsu="100" taijutsu="0" mana="1000" soul="16" prem="1" selftarget="1" aggressive="0" exhaustion="500" needlearn="0" script="yamato/Chiyu no Chikara.lua">
+	   	<vocation id="243-253"/>
+		<vocation id="572-573"/>
+		<vocation id="999"/>
+	</instant>
+
+	<!-- Shikamaru Jutsus -->
+	<instant group="attack" spellid="228" name="Kagemane no Jutsu" words="Kagemane no Jutsu" lvl="10" ninjutsu="5" taijutsu="0" mana="50" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="shikamaru/Kagemane no Jutsu.lua">
+		<vocation id="15"/>
+		<vocation id="254-267"/>
+		<vocation id="574-575"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="229" name="Hikaridama" words="Hikaridama" lvl="50" ninjutsu="30" taijutsu="0" mana="200" prem="0" needtarget="1" range="5" aggressive="1" exhaustion="500" needlearn="0" script="shikamaru/Hikaridama.lua">
+		<vocation id="15"/>
+		<vocation id="254-267"/>
+		<vocation id="574-575"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="230" name="Kage Kubishibari no Jutsu" words="Kage Kubishibari no Jutsu" lvl="75" ninjutsu="40" taijutsu="0" mana="300" prem="0" needtarget="1" range="4" aggressive="1" exhaustion="500" needlearn="0" script="shikamaru/Kage Kubishibari no Jutsu.lua">
+		<vocation id="15"/>
+		<vocation id="254-267"/>
+		<vocation id="574-575"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="231" name="Kage Tsukami no Jutsu" words="Kage Tsukami no Jutsu" lvl="100" ninjutsu="50" taijutsu="0" mana="400" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="shikamaru/Kage Tsukami no Jutsu.lua">
+		<vocation id="257-267"/>
+		<vocation id="574-575"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="232" name="Kagemane Shuriken no Jutsu" words="Kagemane Shuriken no Jutsu" lvl="125" ninjutsu="60" taijutsu="0" mana="500" prem="0" needtarget="1" range="4" aggressive="1" exhaustion="500" needlearn="0" script="shikamaru/Kagemane Shuriken no Jutsu.lua">
+		<vocation id="257-267"/>
+		<vocation id="574-575"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="233" name="Fomeshon Ino Shika Cho" words="Fomeshon Ino Shika Cho" lvl="150" ninjutsu="70" taijutsu="0" mana="600" prem="0" needtarget="1" range="5" aggressive="1" exhaustion="500" needlearn="0" script="shikamaru/Fomeshon Ino Shika Cho.lua">
+		<vocation id="257-267"/>
+		<vocation id="574-575"/>
+		<vocation id="271-281"/>
+		<vocation id="576-577"/>
+		<vocation id="285-295"/>
+		<vocation id="578-579"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="234" name="Kage Nui no Jutsu" words="Kage Nui no Jutsu" lvl="200" ninjutsu="80" taijutsu="0" mana="700" prem="0" needtarget="1" range="4" aggressive="1" exhaustion="500" needlearn="0" script="shikamaru/Kage Nui no Jutsu.lua">
+		<vocation id="257-267"/>
+		<vocation id="574-575"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="235" name="Kageyose no Jutsu" words="Kageyose no Jutsu" lvl="250" ninjutsu="90" taijutsu="0" mana="800" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="Shikamaru/Kageyose no Jutsu.lua">
+		<vocation id="257-267"/>
+		<vocation id="574-575"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="236" name="Nikudan Yoyo" words="Nikudan Yoyo" lvl="300" ninjutsu="100" taijutsu="0" mana="1000" prem="0" needtarget="1" range="4" aggressive="1" exhaustion="500" needlearn="0" script="shikamaru/Nikudan Yoyo.lua">
+		<vocation id="257-267"/>
+		<vocation id="574-575"/>
+		<vocation id="271-281"/>
+		<vocation id="576-577"/>
+		<vocation id="285-295"/>
+		<vocation id="578-579"/>
+		<vocation id="999"/>
+	</instant>
+    <!-- Especiais Shikamaru -->
+	<instant group="attack" spellid="237" name="Kagemane Shuriken" words="Kagemane Shuriken" lvl="25" ninjutsu="20" taijutsu="0" mana="150" soul="4" prem="0" needtarget="1" range="6" aggressive="1" exhaustion="500" needlearn="0" script="shikamaru/Kagemane Shuriken.lua">
+		<vocation id="15"/>
+		<vocation id="254-267"/>
+		<vocation id="574-575"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="238" name="Doton Shoheki" words="Doton Shoheki" lvl="50" ninjutsu="35" taijutsu="0" mana="250" soul="4" prem="0" selftarget="1" aggressive="0" exhaustion="500" needlearn="0" script="shikamaru/Doton Shoheki.lua">
+		<vocation id="15"/>
+		<vocation id="254-267"/>
+		<vocation id="574-575"/>
+		<vocation id="16"/>
+		<vocation id="268-281"/>
+		<vocation id="576-577"/>
+		<vocation id="17"/>
+		<vocation id="282-295"/>
+		<vocation id="578-579"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="239" name="Kage Tsukami Seiko" words="Kage Tsukami Seiko" lvl="100" ninjutsu="60" taijutsu="0" mana="500" soul="8" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="shikamaru/Kage Tsukami Seiko.lua">
+		<vocation id="257-267"/>
+		<vocation id="574-575"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="240" name="Kageyose Seiko" words="Kageyose Seiko" lvl="200" ninjutsu="80" taijutsu="0" mana="1000" soul="10" prem="1" needtarget="1" range="6" aggressive="1" exhaustion="500" needlearn="0" script="shikamaru/Kageyose Seiko.lua">
+		<vocation id="257-267"/>
+		<vocation id="574-575"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="241" name="Kagemane no Jutsu Seko" words="Kagemane no Jutsu Seko" lvl="300" ninjutsu="100" taijutsu="0" mana="2000" soul="16" prem="1" needtarget="1" range="6" aggressive="1" exhaustion="500" needlearn="0" script="shikamaru/Kagemane no Jutsu Seko.lua">
+		<vocation id="257-267"/>
+		<vocation id="574-575"/>
+		<vocation id="999"/>
+	</instant>
+
+	<!-- Chouji Jutsus -->
+	<instant group="attack" spellid="242" name="Nikudan Sensha" words="Nikudan Sensha" lvl="10" ninjutsu="5" taijutsu="0" mana="50" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="chouji/Nikudan Sensha.lua">
+		<vocation id="16"/>
+		<vocation id="268-281"/>
+		<vocation id="576-577"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="243" name="Baika no Jutsu" words="Baika no Jutsu" lvl="20" ninjutsu="15" taijutsu="0" mana="100" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="chouji/Baika no Jutsu.lua">
+		<vocation id="16"/>
+		<vocation id="268-281"/>
+		<vocation id="576-577"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="244" name="Chodan Bakugeki" words="Chodan Bakugeki" lvl="50" ninjutsu="30" taijutsu="0" mana="200" prem="0" needtarget="1" range="1" aggressive="1" exhaustion="500" needlearn="0" script="chouji/Chodan Bakugeki.lua">
+		<vocation id="16"/>
+		<vocation id="268-281"/>
+		<vocation id="576-577"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="245" name="Nikudan Hari Sensha" words="Nikudan Hari Sensha" lvl="75" ninjutsu="40" taijutsu="0" mana="300" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="chouji/Nikudan Hari Sensha.lua">
+		<vocation id="16"/>
+		<vocation id="268-281"/>
+		<vocation id="576-577"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="246" name="Bubun Baika no Jutsu" words="Bubun Baika no Jutsu" lvl="100" ninjutsu="50" taijutsu="0" mana="400" prem="0" needtarget="1" range="3" aggressive="1" exhaustion="500" needlearn="0" script="chouji/Bubun Baika no Jutsu.lua">
+		<vocation id="271-281"/>
+		<vocation id="576-577"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="247" name="Cho Baika no Jutsu" words="Cho Baika no Jutsu" lvl="125" ninjutsu="60" taijutsu="0" mana="500" prem="0" needtarget="1" range="1" aggressive="1" exhaustion="500" needlearn="0" script="chouji/Cho Baika no Jutsu.lua">
+		<vocation id="271-281"/>
+		<vocation id="576-577"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="248" name="Choharite" words="Choharite" lvl="200" ninjutsu="80" taijutsu="0" mana="700" prem="0" needtarget="1" range="1" aggressive="1" exhaustion="500" needlearn="0" script="chouji/Choharite.lua">
+		<vocation id="271-281"/>
+		<vocation id="576-577"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="249" name="Daburu Nikudan Sensha" words="Daburu Nikudan Sensha" lvl="250" ninjutsu="90" taijutsu="0" mana="800" prem="0" needtarget="1" range="3" aggressive="1" exhaustion="500" needlearn="0" script="chouji/Daburu Nikudan Sensha.lua">
+		<vocation id="271-281"/>
+		<vocation id="576-577"/>
+		<vocation id="999"/>
+	</instant>
+    <!-- Especiais Chouji -->
+	<instant group="support" spellid="251" name="BubunBaika no Jutsu" words="BubunBaika no Jutsu" lvl="100" ninjutsu="60" taijutsu="0" mana="500" soul="8" prem="0" selftarget="1" aggressive="0" exhaustion="500" needlearn="0" script="chouji/BubunBaika no Jutsu.lua">
+		<vocation id="271-281"/>
+		<vocation id="576-577"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="252" name="ChoBaika no Jutsu" words="ChoBaika no Jutsu" lvl="200" ninjutsu="80" taijutsu="0" mana="1000" soul="16" prem="1" selftarget="1" aggressive="0" exhaustion="500" needlearn="0" script="chouji/ChoBaika no Jutsu.lua">
+		<vocation id="271-281"/>
+		<vocation id="576-577"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="253" name="Cho Choji Modo" words="Cho Choji Modo" lvl="300" ninjutsu="100" taijutsu="0" mana="1000" soul="16" prem="1" selftarget="1" aggressive="0" exhaustion="500" needlearn="0" script="chouji/Cho Choji Modo.lua">
+		<vocation id="271-281"/>
+		<vocation id="576-577"/>
+		<vocation id="999"/>
+	</instant>
+
+	<!-- Ino Jutsus -->
+	<instant group="attack" spellid="254" name="Shintenshin no Jutsu" words="Shintenshin no Jutsu" lvl="125" ninjutsu="60" taijutsu="0" mana="500" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="ino/Shintenshin no Jutsu.lua">
+		<vocation id="285-295"/>
+		<vocation id="578-579"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="255" name="Shinten Cho no Jutsu" words="Shinten Cho no Jutsu" lvl="200" ninjutsu="80" taijutsu="0" mana="700" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="ino/Shinten Cho no Jutsu.lua">
+		<vocation id="285-295"/>
+		<vocation id="578-579"/>
+		<vocation id="999"/>
+	</instant>
+    <!-- Especiais Ino -->
+	<instant group="healing" spellid="256" name="Shousen Jutsu" words="Shousen Jutsu" lvl="25" ninjutsu="20" taijutsu="0" mana="150" soul="0" prem="0" aggressive="0" selftarget="1" exhaustion="500" needlearn="0" script="ino/Shousen Jutsu.lua">
+		<vocation id="17"/>
+		<vocation id="282-295"/>
+		<vocation id="578-579"/>
+	</instant>
+	<instant group="healing" spellid="257" name="Chakra Control" words="Chakra Control" lvl="100" ninjutsu="60" taijutsu="0" mana="500" soul="4" prem="0" aggressive="0" selftarget="1" exhaustion="500" needlearn="0" script="ino/Chakra Control.lua">
+		<vocation id="285-295"/>
+		<vocation id="578-579"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="healing" spellid="258" name="Mystical Palm DeBuff" words="Mystical Palm DeBuff" lvl="200" ninjutsu="80" taijutsu="0" mana="1000" soul="2" prem="1" params="1" playernameparam="1" aggressive="0" exhaustion="500" needlearn="0" script="ino/Mystical Palm DeBuff.lua">
+		<vocation id="285-295"/>
+		<vocation id="578-579"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="259" name="Shinten Bunshin no Jutsu" words="Shinten Bunshin no Jutsu" lvl="300" ninjutsu="100" taijutsu="0" mana="2000" soul="16" prem="1" needtarget="1" range="6" aggressive="1" exhaustion="500" needlearn="0" script="ino/Shinten Bunshin no Jutsu.lua">
+		<vocation id="257-267"/>
+		<vocation id="574-575"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="260" name="Shinranshin no Jutsu" words="Shinranshin no Jutsu" lvl="1" ninjutsu="1" taijutsu="0" mana="0" soul="0" prem="0" needtarget="1" range="6" aggressive="1" exhaustion="500" needlearn="0" script="ino/Shinranshin no Jutsu.lua">
+		<vocation id="257-267"/>
+		<vocation id="574-575"/>
+		<vocation id="999"/>
+	</instant>
+
+	<!-- Gaara Jutsus -->
+	<instant group="attack" spellid="261" name="Suna Shuriken" words="Suna Shuriken" lvl="10" ninjutsu="5" taijutsu="0" mana="50" prem="0" needtarget="1" range="7" aggressive="1" exhaustion="500" needlearn="0" script="gaara/Suna Shuriken.lua">
+		<vocation id="18"/>
+		<vocation id="296-309"/>
+		<vocation id="580-581"/>
+		<vocation id="19"/>
+		<vocation id="310-323"/>
+		<vocation id="582-583"/>
+		<vocation id="20"/>
+		<vocation id="324-337"/>
+		<vocation id="584-585"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="262" name="Sabaku Kyu" words="Sabaku Kyu" lvl="20" ninjutsu="15" taijutsu="0" mana="100" prem="0" needtarget="1" range="4" aggressive="1" exhaustion="500" needlearn="0" script="gaara/Sabaku Kyu.lua">
+		<vocation id="18"/>
+		<vocation id="296-309"/>
+		<vocation id="580-581"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="263" name="Sabaku Sousou" words="Sabaku Sousou" lvl="50" ninjutsu="30" taijutsu="0" mana="200" prem="0" needtarget="1" range="6" aggressive="1" exhaustion="500" needlearn="0" script="gaara/Sabaku Sousou.lua">
+		<vocation id="18"/>
+		<vocation id="296-309"/>
+		<vocation id="580-581"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="264" name="Ryuusa Bakuryuu" words="Ryuusa Bakuryuu" lvl="75" ninjutsu="40" taijutsu="0" mana="300" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="gaara/Ryuusa Bakuryuu.lua">
+		<vocation id="18"/>
+		<vocation id="296-309"/>
+		<vocation id="580-581"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="265" name="Suna Shigure" words="Suna Shigure" lvl="100" ninjutsu="50" taijutsu="0" mana="400" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="gaara/Suna Shigure.lua">
+		<vocation id="299-309"/>
+		<vocation id="580-581"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="266" name="Suna Arare" words="Suna Arare" lvl="125" ninjutsu="60" taijutsu="0" mana="500" prem="0" needtarget="1" range="5" aggressive="1" exhaustion="500" needlearn="0" script="gaara/Suna Arare.lua">
+		<vocation id="299-309"/>
+		<vocation id="580-581"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="267" name="Sabaku Rou" words="Sabaku Rou" lvl="150" ninjutsu="70" taijutsu="0" mana="600" prem="0" needtarget="1" range="6" aggressive="1" exhaustion="500" needlearn="0" script="gaara/Sabaku Rou.lua">
+		<vocation id="299-309"/>
+		<vocation id="580-581"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="268" name="Sabaku Taisou" words="Sabaku Taisou" lvl="200" ninjutsu="80" taijutsu="0" mana="700" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="gaara/Sabaku Taisou.lua">
+		<vocation id="299-309"/>
+		<vocation id="580-581"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="269" name="Gokusamaisou" words="Gokusamaisou" lvl="250" ninjutsu="90" taijutsu="0" mana="800" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="gaara/Gokusamaisou.lua">
+		<vocation id="299-309"/>
+		<vocation id="580-581"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="270" name="Sabaku Sotaiso" words="Sabaku Sotaiso" lvl="300" ninjutsu="100" taijutsu="0" mana="1000" prem="0" needtarget="1" range="7" aggressive="1" exhaustion="500" needlearn="0" script="gaara/Sabaku Sotaiso.lua">
+		<vocation id="299-309"/>
+		<vocation id="580-581"/>
+		<vocation id="999"/>
+	</instant>
+    <!-- Especiais Gaara -->
+	<instant group="support" spellid="271" name="Suna no Jutsu" words="Suna no Jutsu" lvl="25" ninjutsu="20" taijutsu="0" mana="150" soul="2" prem="0" selftarget="1" aggressive="0" exhaustion="500" needlearn="0" script="gaara/Suna no Jutsu.lua">
+		<vocation id="18"/>
+		<vocation id="296-309"/>
+		<vocation id="580-581"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="272" name="Shukaku no Tate" words="Shukaku no Tate" lvl="50" ninjutsu="35" taijutsu="0" mana="250" soul="4" prem="0" selftarget="1" aggressive="0" exhaustion="500" needlearn="0" script="gaara/Shukaku no Tate.lua">
+		<vocation id="18"/>
+		<vocation id="296-309"/>
+		<vocation id="580-581"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="273" name="Suna no Yoroi" words="Suna no Yoroi" lvl="100" ninjutsu="60" taijutsu="0" mana="500" soul="8" prem="0" selftarget="1" aggressive="0" exhaustion="500" needlearn="0" script="gaara/Suna no Yoroi.lua">
+		<vocation id="299-309"/>
+		<vocation id="580-581"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="274" name="Suna no Tate" words="Suna no Tate" lvl="200" ninjutsu="80" taijutsu="0" mana="1000" soul="12" prem="1" selftarget="1" aggressive="0" exhaustion="500" needlearn="0" script="gaara/Suna no Tate.lua">
+		<vocation id="299-309"/>
+		<vocation id="580-581"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="275" name="Sabaku Sotaiso Fuin" words="Sabaku Sotaiso Fuin" lvl="300" ninjutsu="100" taijutsu="0" mana="1000" soul="12" prem="1" needtarget="1" range="7" aggressive="1" exhaustion="500" needlearn="0" script="gaara/Sabaku Sotaiso Fuin.lua">
+		<vocation id="299-309"/>
+		<vocation id="580-581"/>
+		<vocation id="999"/>
+	</instant>
+
+	<!-- Kankuro Jutsus -->
+	<instant group="attack" spellid="276" name="Akahigi Kiki Sankaku" words="Akahigi Kiki Sankaku" lvl="20" ninjutsu="15" taijutsu="0" mana="100" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="kankuro/Akahigi Kiki Sankaku.lua">
+		<vocation id="19"/>
+		<vocation id="310-323"/>
+		<vocation id="582-583"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="277" name="Karasu Doku Kogeki" words="Karasu Doku Kogeki" lvl="50" ninjutsu="30" taijutsu="0" mana="200" prem="0" needtarget="1" range="7" aggressive="1" exhaustion="500" needlearn="0" script="kankuro/Karasu Doku Kogeki.lua">
+		<vocation id="19"/>
+		<vocation id="310-323"/>
+		<vocation id="582-583"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="278" name="Kugutsu no Jutsu" words="Kugutsu no Jutsu" lvl="75" ninjutsu="40" taijutsu="0" mana="300" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="kankuro/Kugutsu no Jutsu.lua">
+		<vocation id="19"/>
+		<vocation id="310-323"/>
+		<vocation id="582-583"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="279" name="Kurohigi Kiki Ippatsu" words="Kurohigi Kiki Ippatsu" lvl="100" ninjutsu="50" taijutsu="0" mana="400" prem="0" needtarget="1" range="4" aggressive="1" exhaustion="500" needlearn="0" script="kankuro/Kurohigi Kiki Ippatsu.lua">
+		<vocation id="313-323"/>
+		<vocation id="582-583"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="280" name="Kurohigi Sanshouo" words="Kurohigi Sanshouo" lvl="125" ninjutsu="60" taijutsu="0" mana="500" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="kankuro/Kurohigi Sanshouo.lua">
+		<vocation id="313-323"/>
+		<vocation id="582-583"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="281" name="Kurohigi Kiki Sanpatsu" words="Kurohigi Kiki Sanpatsu" lvl="150" ninjutsu="70" taijutsu="0" mana="600" prem="0" needtarget="1" range="4" aggressive="1" exhaustion="500" needlearn="0" script="kankuro/Kurohigi Kiki Sanpatsu.lua">
+		<vocation id="313-323"/>
+		<vocation id="582-583"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="282" name="Sasori Kogeki" words="Sasori Kogeki" lvl="200" ninjutsu="80" taijutsu="0" mana="700" prem="0" needtarget="1" range="4" aggressive="1" exhaustion="500" needlearn="0" script="kankuro/Sasori Kogeki.lua">
+		<vocation id="313-323"/>
+		<vocation id="582-583"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="283" name="Sasori no Ito" words="Sasori no Ito" lvl="250" ninjutsu="90" taijutsu="0" mana="800" prem="0" needtarget="0" aggressive="1" exhaustion="500" needlearn="0" script="kankuro/Sasori no Ito.lua">
+		<vocation id="313-323"/>
+		<vocation id="582-583"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="attack" spellid="284" name="Sasori Ippatsu" words="Sasori Ippatsu" lvl="300" ninjutsu="100" taijutsu="0" mana="1000" prem="0" needtarget="1" range="4" aggressive="1" exhaustion="500" needlearn="0" script="kankuro/Sasori Ippatsu.lua">
+		<vocation id="313-323"/>
+		<vocation id="582-583"/>
+		<vocation id="999"/>
+	</instant>
+    <!-- Especiais Kankuro -->
+	<instant group="support" spellid="285" name="Chakura no Ito" words="Chakura no Ito" lvl="25" ninjutsu="20" taijutsu="0" mana="150" soul="2" prem="0" selftarget="1" aggressive="0" exhaustion="500" needlearn="0" script="kankuro/Chakura no Ito.lua">
+		<vocation id="19"/>
+		<vocation id="310-323"/>
+		<vocation id="582-583"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="286" name="Kuchyose Karasu" words="Kuchyose Karasu" lvl="50" ninjutsu="35" taijutsu="0" mana="250" soul="0" prem="0" selftarget="1" aggressive="0" exhaustion="500" needlearn="0" script="kankuro/Kuchyose Karasu.lua">
+		<vocation id="19"/>
+		<vocation id="310-323"/>
+		<vocation id="582-583"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="287" name="Kurohigi" words="Kurohigi" lvl="100" ninjutsu="60" taijutsu="0" mana="500" soul="8" prem="0" selftarget="1" aggressive="0" exhaustion="500" needlearn="0" script="kankuro/Kurohigi.lua">
+		<vocation id="313-323"/>
+		<vocation id="582-583"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="288" name="Kiki Sanpatsu" words="Kiki Sanpatsu" lvl="200" ninjutsu="80" taijutsu="0" mana="1000" soul="12" prem="1" needtarget="1" range="5" aggressive="1" exhaustion="500" needlearn="0" script="kankuro/Kiki Sanpatsu.lua">
+		<vocation id="313-323"/>
+		<vocation id="582-583"/>
+		<vocation id="999"/>
+	</instant>
+	<instant group="support" spellid="289" name="Kuchyose Sasori" words="Kuchyose Sasori" lvl="300" ninjutsu="100" taijutsu="0" mana="1000" soul="32" prem="1" selftarget="1" aggressive="0" exhaustion="500" needlearn="0" script="kankuro/Kuchyose Sasori.lua">
+		<vocation id="313-323"/>
+		<vocation id="582-583"/>
+		<vocation id="999"/>
+	</instant>
+
+	<!-- Temari Jutsus -->
+	<instant name="Kamaitachi no Jutsu" words="Kamaitachi no Jutsu" lvl="50" taijutsu="0" ninjutsu="30" mana="200" prem="0" exhaustion="500" blockwalls="1" needlearn="0" script="temari/Kamaitachi no Jutsu.lua">
+		<vocation id="20"/>
+		<vocation id="324-337"/>
+		<vocation id="584-585"/>
+		<vocation id="999"/>
+	</instant>
+    <!-- Especiais Temari -->
+
+	<!-- Kabuto Jutsus -->
+    <!-- Especiais Kabuto -->
+
+	<!-- Monster Spells -->
+	<instant name="Throw Shuriken" words="###1" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monsters/target/Throw Shuriken.lua">
+		<vocation id="999"/>
+	</instant>
+	<instant name="Frontal Fire" words="###2" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monsters/wave/Frontal Fire.lua">
+		<vocation id="999"/>
+	</instant>
+	<instant name="Throw Kunai" words="###3" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monsters/target/Throw Kunai.lua">
+		<vocation id="999"/>
+	</instant>
+	<instant name="Throw Explosive Kunai" words="###4" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monsters/target/Throw Explosive Kunai.lua">
+		<vocation id="999"/>
+	</instant>
+	<instant name="Katon Gokakyu" words="###5" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monsters/wave/Katon Gokakyu.lua">
+		<vocation id="999"/>
+	</instant>
+	<instant name="Raiton Area 1" words="###6" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monsters/area/Raiton Area 1.lua">
+		<vocation id="999"/>
+	</instant>
+	<instant name="Raiton Area 2" words="###7" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monsters/area/Raiton Area 2.lua">
+		<vocation id="999"/>
+	</instant>
+	<instant name="Raiton Area 3" words="###8" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monsters/area/Raiton Area 3.lua">
+		<vocation id="999"/>
+	</instant>
+	<instant name="Water Suiryudan" words="###9" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monsters/wave/Water Suiryudan.lua">
+		<vocation id="999"/>
+	</instant>
+	<instant name="Fire Suiryudan" words="###10" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monsters/wave/Fire Suiryudan.lua">
+		<vocation id="999"/>
+	</instant>
+	<instant name="Throw Senbon 1" words="###11" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monsters/target/Throw Senbon 1.lua">
+		<vocation id="999"/>
+	</instant>
+	<instant name="Yonbiko Chakra Control" words="###12" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monsters/wave/Yonbiko Chakra Control.lua">
+		<vocation id="999"/>
+	</instant>
+	<instant name="Yonbiko Imari" words="###13" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monsters/wave/Yonbiko Imari.lua">
+		<vocation id="999"/>
+	</instant>
+	<instant name="Throw Sword" words="###14" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monsters/target/Throw Sword.lua">
+		<vocation id="999"/>
+	</instant>
+	<instant name="Throw Fire" words="###15" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monsters/target/Throw Fire.lua">
+		<vocation id="999"/>
+	</instant>
+	<instant name="Katon 1" words="###16" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monsters/target/Katon 1.lua">
+		<vocation id="999"/>
+	</instant>
+	<instant name="Katon 2" words="###17" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monsters/target/Katon 2.lua">
+		<vocation id="999"/>
+	</instant>
+	<instant name="Fire Dragon" words="###18" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monsters/wave/Fire Dragon.lua">
+		<vocation id="999"/>
+	</instant>
+	<instant name="Fuuton Wave 1" words="###19" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monsters/wave/Fuuton Wave 1.lua">
+		<vocation id="999"/>
+	</instant>
+	<instant name="Fuuton Area 1" words="###20" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monsters/area/Fuuton Area 1.lua">
+		<vocation id="999"/>
+	</instant>
+	<instant name="Throw Small Shuriken" words="###21" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monsters/target/Throw Small Shuriken.lua">
+		<vocation id="999"/>
+	</instant>
+	<instant name="Mokuton" words="###22" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monsters/wave/Mokuton.lua">
+		<vocation id="999"/>
+	</instant>
+	<instant name="Ice Dragon" words="###23" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monsters/wave/Ice Dragon.lua">
+		<vocation id="999"/>
+	</instant>
+	<instant name="Water Shark" words="###24" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monsters/wave/Water Shark.lua">
+		<vocation id="999"/>
+	</instant>
+	<instant name="Frontal Snake" words="###25" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monsters/wave/Frontal Snake.lua">
+		<vocation id="999"/>
+	</instant>
+	<instant name="Karasu Doku" words="###26" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monsters/target/Karasu Doku.lua">
+		<vocation id="999"/>
+	</instant>
+	<instant name="Sabaku" words="###27" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monsters/wave/Sabaku.lua">
+		<vocation id="999"/>
+	</instant>
+	<instant name="Throw Senbon 2" words="###28" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monsters/target/Throw Senbon 2.lua">
+		<vocation id="999"/>
+	</instant>
+	<instant name="Water Wall" words="###29" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monsters/area/Water Wall.lua">
+		<vocation id="999"/>
+	</instant>
+	<instant name="Water Bubbles" words="###30" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monsters/wave/Water Bubbles.lua">
+		<vocation id="999"/>
+	</instant>
+	<instant name="Water Ball" words="###31" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monsters/wave/Water Ball.lua">
+		<vocation id="999"/>
+	</instant>
+	<instant name="Small Shark" words="###32" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monsters/area/Small Shark.lua">
+		<vocation id="999"/>
+	</instant>
+	<instant name="Throw Water Shark" words="###33" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monsters/target/Throw Water Shark.lua">
+		<vocation id="999"/>
+	</instant>
+	<instant name="Barrier" words="###34" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monsters/area/Barrier.lua">
+		<vocation id="999"/>
+	</instant>
+	<instant name="Zetsu Henge" words="###35" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monsters/target/Zetsu Henge.lua">
+		<vocation id="999"/>
+	</instant>
+	<instant name="Water Wave" words="###36" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monsters/wave/Water Wave.lua">
+		<vocation id="999"/>
+	</instant>
+	<instant name="Fuuton Renkuudan" words="###37" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monsters/target/Fuuton Renkuudan.lua">
+		<vocation id="999"/>
+	</instant>
+
+</spells>

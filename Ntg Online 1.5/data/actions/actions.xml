@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<actions>
+
+	<!-- Akatsuki VS Anbu Flags -->
+	<action fromaid="3201" toaid="3220" script="akatvsanbu/flags.lua"/>
+
+	<!-- Shop -->
+	<action itemid="2322" script="shop/10 days.lua"/>
+	<action itemid="2323" script="shop/30 days.lua"/>
+
+	<action itemid="13357;13358;13359;13360" script="shop/raiton box.lua"/>
+	<action itemid="13363;13364;13365;13366" script="shop/katon box.lua"/>
+	<action itemid="13369;13370;13371;13372" script="shop/fuuton box.lua"/>
+	<action itemid="13375;13376;13377;13378" script="shop/suiton box.lua"/>
+	<action itemid="2231;2354;2632;2634" script="shop/loss box.lua"/>
+
+	<action itemid="2273" script="shop/kuchiyose scroll.lua"/>
+	<action itemid="2288" script="shop/sharingan scroll.lua"/>
+	<action itemid="2207;5809;12499" script="shop/exp boost.lua"/>
+	<!-- <action itemid="2308" script="shop/frag remover.lua"/> -->
+
+	<!-- Edo Tensei -->
+	<!-- <action itemid="12684" script="edocatch.lua"/> -->
+	<!-- <action itemid="12685" script="edogo.lua"/> -->
+
+	<!-- Radar -->
+	<action itemid="9812" script="boss detector.lua" allowfaruse="1"/>
+
+	<!-- Hiraishin -->
+	<action itemid="2372" script="hiraishin.lua" allowfaruse="1"/>
+
+	<!-- Quests -->
+	<action uniqueid="8084" script="sagas/pain2.lua"/>
+	<action uniqueid="6000" script="quests/raikage.lua"/>
+	<action uniqueid="6001" script="quests/raikage2.lua"/>
+	<action uniqueid="6002" script="quests/raikage3.lua"/>
+	<action uniqueid="6003" script="anni/aniheh.lua"/>
+	<action uniqueid="6004" script="anni/ani100l.lua"/>
+	<action uniqueid="6005" script="anni/shippuden.lua"/>
+	<action uniqueid="6006" script="anni/thelast.lua"/>
+	<action uniqueid="9005" script="anni/ani100q.lua"/>
+	<action uniqueid="9006" script="anni/ani100q.lua"/>
+	<action uniqueid="9007" script="anni/ani100q.lua"/>
+	<action uniqueid="9008" script="anni/ani100q.lua"/>
+	<action uniqueid="6009" script="anni/ani200l.lua"/>
+	<action uniqueid="9010" script="anni/ani200q.lua"/>
+	<action uniqueid="9011" script="anni/ani200q.lua"/>
+	<action uniqueid="9012" script="anni/ani200q.lua"/>
+	<action uniqueid="9013" script="anni/ani200q.lua"/>
+	<action uniqueid="6014" script="anni/ani300l.lua"/>
+	<action uniqueid="9015" script="anni/ani300q.lua"/>
+	<action uniqueid="9016" script="anni/ani300q.lua"/>
+	<action uniqueid="9017" script="anni/ani300q.lua"/>
+	<action uniqueid="9018" script="anni/ani300q.lua"/>
+	<action uniqueid="7100" script="anni/thelastq.lua"/>
+	<action uniqueid="7101" script="anni/thelastq.lua"/>
+	<action uniqueid="6020" script="quests/iquesta.lua"/>
+	<action uniqueid="6021" script="quests/iquesta2.lua"/>
+	<action uniqueid="6022" script="quests/iquesta3.lua"/>
+	<action uniqueid="9020" script="quests/taju.lua"/>
+	<action actionid="2122" script="kuchiyosedoor.lua"/>
+
+	<action itemid="1740" script="quests/system.lua"/>
+	<action actionid="1988" script="quests/inicial.lua"/>
+	
+	<action itemid="2289;2291;2292;2293;2294;2295;2296;2298;2299" script="bijuu/bijuu scroll.lua"/>
+
+	<action itemid="8299" script="poty/Small Chakra Potion.lua"/>
+	<action itemid="8297" script="poty/Small Health Potion.lua"/>
+	<action itemid="7963" script="poty/Chakra Pill.lua"/>
+	<action itemid="8306" script="poty/Health Pill.lua"/>
+	<action itemid="8302" script="poty/Adrenaline.lua"/>
+	<action itemid="2266" script="poty/Sanshoku ichi Ganyaku.lua"/>
+	<action itemid="2267" script="poty/Sanshoku ni Ganyaku.lua"/>
+	<action itemid="2272" script="poty/Sanshoku san Ganyaku.lua"/>
+	<action itemid="2268" script="poty/Sanshoku max Ganyaku.lua"/>
+	<action itemid="2008" script="poty/Sake.lua"/>
+	<action itemid="2011" script="poty/Buster Potion.lua"/>
+	<action itemid="7439" script="poty/Master Potion.lua"/>
+	<action itemid="7964" script="poty/Great Pill.lua"/>
+	<action itemid="8305" script="poty/Ultimate Pill.lua"/>
+	<action itemid="8301" script="poty/Stamina Shoot.lua"/>
+	<action itemid="8300" script="poty/Lucky Potion.lua"/>
+
+
+	<action itemid="11660" script="papper1.lua"/>
+	<action itemid="11661" script="papper7.lua"/>
+
+	<action itemid="2688" script="saga1.lua"/>
+	<action actionid="8062" script="saga62.lua"/>
+	<action actionid="8017" script="treinamento1.lua"/>
+	<action actionid="8078" script="treinamento3.lua"/>
+	<action itemid="2154" script="saga100.lua"/>
+
+	<action itemid="384" script="rope.lua"/>
+	<action itemid="418" script="rope.lua"/>
+
+	<action itemid="9693" script="outfitsdoll.lua"/>
+	<action itemid="9694" script="mount_doll.lua"/>
+
+	<!-- Tools -->
+	<action itemid="2420" script="tools/machete.lua"/>
+	<action itemid="2550" script="tools/scythe.lua"/>
+	<action itemid="2580" script="tools/fishing.lua" allowfaruse="1"/>
+	<action itemid="2554" script="tools/shovel.lua"/>
+	<action itemid="2120" script="tools/rope.lua"/>
+	<!-- action itemid="2553" script="tools/pick.lua" /-->
+
+	<!-- Transform and decay -->
+	<action fromid="1479" toid="1480" script="other/decayto.lua"/>
+	<action fromid="1634" toid="1641" script="other/decayto.lua"/>
+	<action fromid="1786" toid="1793" script="other/decayto.lua"/>
+	<action fromid="1873" toid="1876" script="other/decayto.lua"/>
+	<action fromid="1945" toid="1946" script="other/decayto.lua"/>
+	<action fromid="2037" toid="2042" script="other/decayto.lua"/>
+	<action fromid="2044" toid="2045" script="other/decayto.lua"/>
+	<action fromid="2047" toid="2048" script="other/decayto.lua"/>
+	<action fromid="2050" toid="2055" script="other/decayto.lua"/>
+	<action fromid="2058" toid="2061" script="other/decayto.lua"/>
+	<action fromid="2064" toid="2069" script="other/decayto.lua"/>
+	<action fromid="2096" toid="2097" script="other/decayto.lua"/>
+	<action fromid="2162" toid="2163" script="other/decayto.lua"/>
+	<action itemid="2578" script="other/decayto.lua"/>
+	<action fromid="3947" toid="3948" script="other/decayto.lua"/>
+	<action fromid="5812" toid="5813" script="other/decayto.lua"/>
+	<action fromid="6489" toid="6490" script="other/decayto.lua"/>
+	<action fromid="7058" toid="7059" script="other/decayto.lua"/>
+	<action fromid="8684" toid="8691" script="other/decayto.lua"/>
+	<action fromid="9575" toid="9582" script="other/decayto.lua"/>
+	<action fromid="9747" toid="9750" script="other/decayto.lua"/>
+	<action fromid="19691" toid="19692" script="other/decayto.lua"/>
+
+	<!-- Food -->
+	<action fromid="2157" toid="2159" script="other/food.lua"/>
+	<action fromid="2363" toid="2363" script="other/food.lua"/>
+	<action fromid="2666" toid="2672" script="other/food.lua"/>
+	<action itemid="2674" script="other/food.lua"/>
+	<action fromid="2676" toid="2687" script="other/food.lua"/>
+	<action itemid="2690" script="other/food.lua"/>
+	<action itemid="2691" script="other/food.lua"/>
+	<action fromid="2695" toid="2696" script="other/food.lua"/>
+	<action fromid="2787" toid="2796" script="other/food.lua"/>
+	<action itemid="6125" script="other/food.lua"/>
+	<action itemid="6279" script="other/food.lua"/>
+	<action itemid="6394" script="other/food.lua"/>
+	<action itemid="6501" script="other/food.lua"/>
+	<action fromid="6541" toid="6545" script="other/food.lua"/>
+	<action itemid="6569" script="other/food.lua"/>
+	<action itemid="6574" script="other/food.lua"/>
+	<action itemid="7158" script="other/food.lua"/>
+	<action itemid="7159" script="other/food.lua"/>
+	<action fromid="7372" toid="7377" script="other/food.lua"/>
+
+	<!-- Other -->
+	<action itemid="2114" script="other/piggybank.lua"/>
+
+	<action itemid="6576" script="other/fireworksrocket.lua"/>
+	<action itemid="2036" script="other/watch.lua"/>
+	<action fromid="1728" toid="1731" script="other/watch.lua"/>
+
+	<action itemid="2579" script="other/trap.lua"/>
+	<action itemid="2148" script="other/changegold.lua"/>
+	<action itemid="2152" script="other/changegold.lua"/>
+	<action itemid="2160" script="other/changegold.lua"/>
+	<action fromid="3901" toid="3938" script="other/constructionkits.lua"/>
+	<action fromid="5086" toid="5088" script="other/constructionkits.lua"/>
+	<action fromid="6114" toid="6115" script="other/constructionkits.lua"/>
+	<action fromid="6372" toid="6373" script="other/constructionkits.lua"/>
+	<action fromid="7960" toid="7962" script="other/constructionkits.lua"/>
+	<action fromid="8692" toid="8693" script="other/constructionkits.lua"/>
+	<action itemid="7503" script="other/constructionkits.lua"/>
+	<action itemid="7700" script="other/constructionkits.lua"/>
+	<action itemid="430" script="other/teleport.lua"/>
+
+	<action itemid="1386" script="other/teleport.lua"/>
+	<action itemid="3678" script="other/teleport.lua"/>
+	<action itemid="5543" script="other/teleport.lua"/>
+	<action itemid="8580" script="other/teleport.lua"/>
+	<action itemid="8599" script="other/teleport.lua"/>
+
+	<action fromid="7794" toid="7799" script="other/dice.lua"/>
+	<action fromid="6436" toid="6447" script="other/windows.lua"/>
+	<action fromid="6450" toid="6473" script="other/windows.lua"/>
+	<action fromid="6788" toid="6791" script="other/windows.lua"/>
+	<action fromid="7025" toid="7032" script="other/windows.lua"/>
+	<action fromid="1209" toid="1214" script="other/doors.lua"/>
+	<action fromid="1219" toid="1226" script="other/doors.lua"/>
+	<action itemid="1229;1247;1261;5103;5121;3540;5294;6896;7038;6208;6265;8557;9181;9283" script="leveldoor.lua"/>
+	<action itemid="1227;1245;1259;5112;5292;5130;3549;6905;7047;6206;6263;8555;9179;9281" script="leveldoor1.lua"/>
+	<action fromid="1231" toid="1244" script="other/doors.lua"/>
+	<action itemid="1246" script="other/doors.lua"/>
+	<action fromid="1248" toid="1258" script="other/doors.lua"/>
+	<action itemid="1260" script="other/doors.lua"/>
+	<action fromid="1262" toid="1264" script="other/doors.lua"/>
+	<action fromid="1539" toid="1542" script="other/doors.lua"/>
+	<action fromid="2086" toid="2092" script="other/doors.lua"/>
+	<action fromid="3535" toid="3539" script="other/doors.lua"/>
+	<action fromid="3541" toid="3548" script="other/doors.lua"/>
+	<action fromid="3550" toid="3552" script="other/doors.lua"/>
+	<action fromid="4913" toid="4918" script="other/doors.lua"/>
+	<action fromid="5082" toid="5085" script="other/doors.lua"/>
+	<action fromid="5116" toid="5120" script="other/doors.lua"/>
+	<action fromid="5123" toid="5129" script="other/doors.lua"/>
+	<action fromid="5132" toid="5136" script="other/doors.lua"/>
+	<action fromid="5137" toid="5145" script="other/doors.lua"/>
+	<action fromid="5278" toid="5291" script="other/doors.lua"/>
+	<action itemid="5293;5295" script="other/doors.lua"/>
+	<action fromid="5515" toid="5518" script="other/doors.lua"/>
+	<action fromid="5732" toid="5737" script="other/doors.lua"/>
+	<action fromid="5745" toid="5749" script="other/doors.lua"/>
+	<action fromid="6192" toid="6205" script="other/doors.lua"/>
+	<action itemid="6207;6209" script="other/doors.lua"/>
+	<action fromid="6249" toid="6262" script="other/doors.lua"/>
+	<action itemid="6264;6266" script="other/doors.lua"/>
+	<action fromid="6795" toid="6802" script="other/doors.lua"/>
+	<action fromid="6891" toid="6894" script="other/doors.lua"/>
+	<action fromid="6897" toid="6904" script="other/doors.lua"/>
+	<action fromid="6906" toid="6908" script="other/doors.lua"/>
+	<action fromid="7033" toid="7037" script="other/doors.lua"/>
+	<action fromid="7039" toid="7046" script="other/doors.lua"/>
+	<action fromid="7048" toid="7050" script="other/doors.lua"/>
+	<action fromid="7054" toid="7057" script="other/doors.lua"/>
+	<action fromid="8541" toid="8554" script="other/doors.lua"/>
+	<action itemid="8556;8558" script="other/doors.lua"/>
+	<action fromid="9165" toid="9178" script="other/doors.lua"/>
+	<action itemid="9180" script="other/doors.lua"/>
+	<action fromid="9182" toid="9184" script="other/doors.lua"/>
+	<action fromid="9267" toid="9186" script="other/doors.lua"/>
+
+	<action itemid="5791" script="other/stuffeddragon.lua"/>
+	<action itemid="1877" script="other/watch.lua"/>
+
+	<!-- Enchanting -->
+	<action itemid="2261" script="suiton enchant.lua"/>
+	<action itemid="2262" script="raiton enchant.lua"/>
+	<action itemid="2263" script="katon enchant.lua"/>
+	<action itemid="2264" script="fuuton enchant.lua"/>
+	<action itemid="2265" script="doton enchant.lua"/>
+</actions>

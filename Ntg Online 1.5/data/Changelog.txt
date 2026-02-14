@@ -1,0 +1,24 @@
+13/09/2024 - Conversão dos items.otbm para a versão 8.60 v2
+13/09/2024 - Conversão do mapa para a versão 8.60
+13/09/2024 - Desbloqueio das montarias no cliente para correção de bugs de sprites
+13/09/2024 - Aumento do limite de effects e distance effects
+13/09/2024 - Revisão e atualização do sistema de portas com level
+13/09/2024 - Revisão e atualização das bandeiras do sistema de akatsuki vs anbu
+
+16/09/2024 - Revisão e atualização do sistema de bijuus
+16/09/2024 - Atualizado o vocations.xml com as devidas vocações do servidor antigo
+16/09/2024 - Ajustado o corpse por vocations nas sources e vocations.xml
+21/09/2024 - Adicionado o sistema de efeito nas vocações pelo vocations.xml
+21/09/2024 - Ajustado o efeito de todas as vocações no vocations.xml
+21/09/2024 - Adicionado algumas spells para testar
+26/09/2024 - Atualizado vários scripts em actions.xml (pasta shop e poty) para que se tornem funcional e comentado os scripts que estão desativados
+26/09/2024 - Adicionado os comandos transform e revert
+26/09/2024 - Retirado o exhaust para que seja possível usar itens enquando o personagem anda
+28/09/2024 - Ajustado os comandos /i, /r e /attr que nao funcionavam corretamente quando colocado a quantidade dos itens
+28/09/2024 - Ajustado o sistema de mortes para que considere todos os tipos de AOL
+28/09/2024 - Todas as talkactions revisadas com excessão do sistema de War
+02/10/2024 - Ajustado o sistema de bonus de experiencia e adicionado o item exp boost juntamente com o comando !boosts
+02/10/2024 - Adicionado proteção para que summons de um mesmo jogador não causem dano entre si
+02/10/2024 - Adicionado os comandos /storage e !saga
+15/10/2024 - Ajustado o xml de vários monsters e adicionado várias spells de monsters
+15/10/2024 - Adicionado sistema de lucky potion com especificação dos itens obtidos através do bonus

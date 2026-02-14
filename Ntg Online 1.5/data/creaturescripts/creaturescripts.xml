@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<creaturescripts>
+
+	<!-- Others -->
+	<event type="login" name="PlayerLogin" script="login.lua" />
+	<event type="logout" name="PlayerLogout" script="logout.lua" />
+	<event type="login" name="RegenerateStamina" script="regeneratestamina.lua" />
+	<event type="death" name="PlayerDeath" script="playerdeath.lua" />
+	<event type="death" name="DropLoot" script="droploot.lua" />
+	<event type="healthchange" name="Summonprotection" script="summonprotection.lua" />
+	<event type="healthchange" name="PvP" script="pvp.lua" />
+
+
+	<!-- AntiBot -->
+	<event type="login" name="AntiBot" script="players/antibot.lua" />
+
+	<!-- players -->
+	<event type="login" name="FreeBless" script="players/freeBless.lua" />
+	<event type="login" name="OnlineBonus" script="players/onlineBonus.lua" />
+	<event type="logout" name="OnlineBonusLogout" script="players/onlineBonus.lua" />
+	<event type="advance" name="AnimationUp" script="players/animationUp.lua" />
+
+	<event type="healthchange" name="Combat_Balance" script="combat_balance.lua"/>
+	<event type="healthchange" name="DeathSystem" script="DeathSystem.lua"/>
+	<event type="extendedopcode" name="DeathSystemWindow" script="DeathSystem.lua"/>
+
+</creaturescripts>
