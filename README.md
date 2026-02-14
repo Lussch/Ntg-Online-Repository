@@ -18,4 +18,4 @@ Este projeto demonstra competências em desenvolvimento C++ (Core), scripting em
 * `/data`: Lógica do jogo escrita em Lua (Scripts, Actions, Sistemas).
 
 ## ✒️ Autor
-* **Lucas Alexandre** - [LinkedIn](https://www.linkedin.com/in/lucas-a-8a9685234/)
+* **Lucas Alexandre** - [LinkedIn](https://www.linkedin.com/in/lucasalexandredev/)
